@@ -1,0 +1,1668 @@
+[
+  {
+    "sentence": "El gato está en la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la caja",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][closed]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato sale de la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la caja",
+    "spatial_predicate": {
+      "text": "sale de",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato entra a la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la caja",
+    "spatial_predicate": {
+      "text": "entra a",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "a",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El pez está en la pecera.",
+    "language": "es",
+    "figure": "El pez",
+    "ground": "la pecera",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][closed]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El niño sacó al pez de la pecera.",
+    "language": "es",
+    "figure": "el pez",
+    "ground": "la pecera",
+    "spatial_predicate": {
+      "text": "sacó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El niño puso al pez en la pecera.",
+    "language": "es",
+    "figure": "el pez",
+    "ground": "la pecera",
+    "spatial_predicate": {
+      "text": "puso",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][containment][closed]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato está en la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato salió de la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "salió de",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato entró a la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "entró a",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "a",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][containment][closed]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "La mosca está volando dentro de la casa.",
+    "language": "es",
+    "figure": "la mosca",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "está volando",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "dentro de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "La mosca salió de la casa.",
+    "language": "es",
+    "figure": "la mosca",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "salió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "La mosca entró en la casa.",
+    "language": "es",
+    "figure": "la mosca",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "entró en",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El imán está pegado en el refrigerador.",
+    "language": "es",
+    "figure": "El imán",
+    "ground": "el refrigerador",
+    "spatial_predicate": {
+      "text": "está pegado",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][attachment]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El niño despegó el imán del refrigerador.",
+    "language": "es",
+    "figure": "el imán",
+    "ground": "el refrigerador",
+    "spatial_predicate": {
+      "text": "despegó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "del",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "El niño pegó el imán en el refrigerador.",
+    "language": "es",
+    "figure": "el imán",
+    "ground": "el refrigerador",
+    "spatial_predicate": {
+      "text": "pegó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][attachment]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El pájaro está en el suelo.",
+    "language": "es",
+    "figure": "El pájaro",
+    "ground": "el suelo",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El pájaro se levantó del suelo.",
+    "language": "es",
+    "figure": "El pájaro",
+    "ground": "el suelo",
+    "spatial_predicate": {
+      "text": "se levantó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "del",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El pájaro bajó al suelo.",
+    "language": "es",
+    "figure": "El pájaro",
+    "ground": "el suelo",
+    "spatial_predicate": {
+      "text": "bajó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "al",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El pájaro está volando sobre la casa.",
+    "language": "es",
+    "figure": "El pájaro",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "está volando",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "sobre",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El pájaro voló desde arriba de la casa.",
+    "language": "es",
+    "figure": "El pájaro",
+    "ground": "arriba de la casa",
+    "spatial_predicate": {
+      "text": "voló",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      },
+      {
+        "text": "arriba",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El pájaro voló hacia arriba de la casa.",
+    "language": "es",
+    "figure": "El pájaro",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "voló",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia arriba de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[superposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato está en la cima de la montaña.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la cima de la montaña",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "en",
+        "type": "adposition"
+      },
+      {
+        "text": "cima",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato bajó desde la cima de la montaña.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la cima de la montaña",
+    "spatial_predicate": {
+      "text": "bajó desde",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      },
+      {
+        "text": "cima",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato subió a la cima de la montaña.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la cima de la montaña",
+    "spatial_predicate": {
+      "text": "subió a",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "a",
+        "type": "adposition"
+      },
+      {
+        "text": "cima",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El helicóptero está flotando sobre el techo del edificio.",
+    "language": "es",
+    "figure": "El helicóptero",
+    "ground": "el techo del edificio",
+    "spatial_predicate": {
+      "text": "está flotando",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "sobre",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "El helicóptero voló desde el techo del edificio.",
+    "language": "es",
+    "figure": "El helicóptero",
+    "ground": "el techo del edificio",
+    "spatial_predicate": {
+      "text": "voló desde",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El helicóptero voló sobre el techo del edificio.",
+    "language": "es",
+    "figure": "el helicóptero",
+    "ground": "el techo del edificio",
+    "spatial_predicate": {
+      "text": "voló sobre",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "sobre",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato está debajo de la manta.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la manta",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "debajo de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato salió de debajo de la manta.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la manta",
+    "spatial_predicate": {
+      "text": "salió de",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "debajo",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato se metió debajo de la manta.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la manta",
+    "spatial_predicate": {
+      "text": "se metió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "debajo",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato está debajo de la mesa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la mesa",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "debajo de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato salió de debajo de la mesa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la mesa",
+    "spatial_predicate": {
+      "text": "salió de",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "debajo",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato se metió debajo de la mesa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la mesa",
+    "spatial_predicate": {
+      "text": "se metió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "debajo",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato está a la derecha de la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "a",
+        "type": "adposition"
+      },
+      {
+        "text": "derecha",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió desde la derecha de la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la derecha de la casa",
+    "spatial_predicate": {
+      "text": "corrió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      },
+      {
+        "text": "derecha",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió hacia la derecha de la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la derecha de la casa",
+    "spatial_predicate": {
+      "text": "corrió hacia",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "El gato está a la izquierda de la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "a",
+        "type": "adposition"
+      },
+      {
+        "text": "izquierda",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió desde la izquierda de la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la izquierda de la casa",
+    "spatial_predicate": {
+      "text": "corrió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      },
+      {
+        "text": "izquierda",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió hacia la izquierda de la casa.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la izquierda de la casa",
+    "spatial_predicate": {
+      "text": "corrió hacia",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "izquierda",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "El gato está adelante de la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la caja",
+    "spatial_predicate": {
+      "text": "está adelante",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "adelante de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió desde adelante de la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "adelante de la caja",
+    "spatial_predicate": {
+      "text": "corrió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      },
+      {
+        "text": "adelante",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió hacia adelante de la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la caja",
+    "spatial_predicate": {
+      "text": "corrió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "adelante",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato está atrás de la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "la caja",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "atrás de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió desde atrás de la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "atrás de la caja",
+    "spatial_predicate": {
+      "text": "corrió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      },
+      {
+        "text": "atrás",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El gato corrió hacia atrás de la caja.",
+    "language": "es",
+    "figure": "El gato",
+    "ground": "atrás de la caja",
+    "spatial_predicate": {
+      "text": "corrió",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "atrás",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El zorro está delante de la casa.",
+    "language": "es",
+    "figure": "El zorro",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "delante",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "El zorro se aleja de adelante de la casa.",
+    "language": "es",
+    "figure": "El zorro",
+    "ground": "adelante de la casa",
+    "spatial_predicate": {
+      "text": "se aleja",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "adelante",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El zorro camina hacia el frente de la casa.",
+    "language": "es",
+    "figure": "El zorro",
+    "ground": "el frente de la casa",
+    "spatial_predicate": {
+      "text": "camina",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "intrinsic",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "El zorro está atrás de la casa.",
+    "language": "es",
+    "figure": "El zorro",
+    "ground": "la casa",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "atrás de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El zorro se aleja de atrás de la casa.",
+    "language": "es",
+    "figure": "El zorro",
+    "ground": "atrás de la casa",
+    "spatial_predicate": {
+      "text": "se aleja",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "atrás",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El zorro camina hacia atrás de la casa.",
+    "language": "es",
+    "figure": "El zorro",
+    "ground": "atrás de la casa",
+    "spatial_predicate": {
+      "text": "camina",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "atrás",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil está al norte de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "la iglesia",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "al norte de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "absolute",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil se alejó desde el norte de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "el norte de la iglesia",
+    "spatial_predicate": {
+      "text": "se alejó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "absolute",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil condujo hacia el norte de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "el norte de la iglesia",
+    "spatial_predicate": {
+      "text": "condujo hacia",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil está al sur de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "la iglesia",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "al sur de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "absolute",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil se alejó desde el sur de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "el sur de la iglesia",
+    "spatial_predicate": {
+      "text": "se alejó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil condujo hacia el sur de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "el sur de la iglesia",
+    "spatial_predicate": {
+      "text": "condujo hacia",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "absolute",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil está al este de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "la iglesia",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "al este de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "absolute",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil se alejó desde el este de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "el este de la iglesia",
+    "spatial_predicate": {
+      "text": "se alejó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil condujo hacia el este de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "la iglesia",
+    "spatial_predicate": {
+      "text": "condujo hacia",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hacia",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil está al oeste de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "la iglesia",
+    "spatial_predicate": {
+      "text": "está",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "al oeste de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "absolute",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil se alejó desde el oeste de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "el oeste de la iglesia",
+    "spatial_predicate": {
+      "text": "se alejó",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "desde",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "El automóvil condujo hacia el oeste de la iglesia.",
+    "language": "es",
+    "figure": "El automóvil",
+    "ground": "la iglesia",
+    "spatial_predicate": {
+      "text": "condujo hacia",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  }
+]

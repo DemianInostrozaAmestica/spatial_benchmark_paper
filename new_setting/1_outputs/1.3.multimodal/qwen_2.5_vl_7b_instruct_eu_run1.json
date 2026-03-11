@@ -1,0 +1,1581 @@
+[
+  {
+    "sentence": "Katua kutxan dago.",
+    "language": "eu",
+    "image": "1.png",
+    "figure": "katua",
+    "ground": "katua",
+    "spatial_predicate": {
+      "text": "katua kutxan dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "kutxan",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[containment][closed]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxatik jauzi egiten ari da.",
+    "language": "eu",
+    "image": "2.png",
+    "figure": "katua",
+    "ground": "katua",
+    "spatial_predicate": {
+      "text": "katua kutxatik jauzi egiten ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "kutxatik",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxara jauzi egiten ari da.",
+    "language": "eu",
+    "image": "3.png",
+    "figure": "katua",
+    "ground": "katua",
+    "spatial_predicate": {
+      "text": "jauzi egiten ari da",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "kutxara",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Arraina arrainontzian dago.",
+    "language": "eu",
+    "image": "4.png",
+    "figure": "arrainontzian",
+    "ground": "Arraina arrainontzian dago.",
+    "spatial_predicate": {
+      "text": "Arraina arrainontzian dago.",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "arrainontzian",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Umea arraina arrainontzitik ateratzen ari da.",
+    "language": "eu",
+    "image": "5.png",
+    "figure": "umea arraina",
+    "ground": "arrainontzitik",
+    "spatial_predicate": {
+      "text": "ateratzen ari da",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "arrainontzitik",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Umea arraina arrainontzian sartzen ari da.",
+    "language": "eu",
+    "image": "6.png",
+    "figure": "umea arraina",
+    "ground": "arrainontzian",
+    "spatial_predicate": {
+      "text": "arraina arrainontzian sartzen ari da",
+      "type": "verb phrase"
+    },
+    "spatial_markers": [
+      {
+        "text": "arrainontzian",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open] - The fish is being placed into the fishbowl.",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Katua etxe barruan dago.",
+    "language": "eu",
+    "image": "7.png",
+    "figure": "katua",
+    "ground": "etxe barruan",
+    "spatial_predicate": {
+      "text": "Katua etxe barruan dago.",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "barruan",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][closed]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Katua etxetik ateratzen ari da.",
+    "language": "eu",
+    "image": "8.png",
+    "figure": "katua",
+    "ground": "The cat is coming out of the house.",
+    "spatial_predicate": {
+      "text": "katua etxetik ateratzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "etxe",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua etxean sartzen ari da.",
+    "language": "eu",
+    "image": "9.png",
+    "figure": "katua",
+    "ground": "the cat inside the house",
+    "spatial_predicate": {
+      "text": "Katua etxean sartzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "etxean",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open] - The cat is about to enter the house.",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Eulia etxe barruan dago.",
+    "language": "eu",
+    "image": "10.png",
+    "figure": "Eulia",
+    "ground": "Eulia etxe barruan dago.",
+    "spatial_predicate": {
+      "text": "dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "barruan",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Eulia etxetik ateratzen ari da.",
+    "language": "eu",
+    "image": "11.png",
+    "figure": "Eulia",
+    "ground": "the house",
+    "spatial_predicate": {
+      "text": "Eulia etxetik ateratzen ari da",
+      "type": "sentence"
+    },
+    "spatial_markers": [
+      {
+        "text": "etxetik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Eulia etxean sartzen ari da.",
+    "language": "eu",
+    "image": "12.png",
+    "figure": "Eulia",
+    "ground": "the house",
+    "spatial_predicate": {
+      "text": "Eulia etxean sartzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "etxea",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Imana hozkailuari itsatsita dago.",
+    "language": "eu",
+    "image": "13.png",
+    "figure": "hozkailua",
+    "ground": "The reference object, site, or region relative to which the Figure's location or motion is specified. Extract the complete noun phrase that serves as the landmark, including all determiners, modifiers, and complements. This includes any lexical elements with spatial meaning (like 'top', 'front', 'right', 'side', 'cima', 'lado', '上面') when they function as the head noun of the phrase. The entire noun phrase built around such spatial nouns (e.g., 'la cima del edificio', 'the top of the mountain', '大楼的上面') must be extracted as the complete ground.",
+    "spatial_predicate": {
+      "text": "Imana hozkailuari itsatsita dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "hozkailuari",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Umea imana hozkailutik kentzen ari da.",
+    "language": "eu",
+    "image": "14.png",
+    "figure": "umea imana",
+    "ground": "the top of the refrigerator",
+    "spatial_predicate": {
+      "text": "Umea imana hozkailutik kentzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "hozkailutik",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact] - physical contact between Child and Refrigerator",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Umea imana hozkailuari itsasten ari zaio.",
+    "language": "eu",
+    "image": "15.png",
+    "figure": "umea imana hozkailuari",
+    "ground": "the top of the refrigerator",
+    "spatial_predicate": {
+      "text": "Umea imana hozkailuari itsasten ari zaio.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "hozkailuari",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Txoria lurraren gainean dago.",
+    "language": "eu",
+    "image": "16.png",
+    "figure": "txoria",
+    "ground": "Txoria lurraren gainean",
+    "spatial_predicate": {
+      "text": "Txoria lurraren gainean dago",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "lurraren",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "gainean",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][open]",
+      "projective": {
+        "type": "absolute",
+        "value": "ground"
+      }
+    }
+  },
+  {
+    "sentence": "Txoria lurretik altxatzen ari da.",
+    "language": "eu",
+    "image": "17.png",
+    "figure": "txoria",
+    "ground": "lurretik",
+    "spatial_predicate": {
+      "text": "Txoria lurretik altxatzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "lurretik",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Txoria lurrera jaisten ari da.",
+    "language": "eu",
+    "image": "18.png",
+    "figure": "txoria",
+    "ground": "The ground",
+    "spatial_predicate": {
+      "text": "Txoria lurrera jaisten ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "lurrera",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "Txoria etxearen gainean hegan egiten ari da.",
+    "language": "eu",
+    "image": "19.png",
+    "figure": "txoria",
+    "ground": "Txoria etxearen gainean",
+    "spatial_predicate": {
+      "text": "Txoria etxearen gainean hegan egiten ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "gainean",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Txoria etxe gainetik kanpora hegan egiten ari da.",
+    "language": "eu",
+    "image": "20.png",
+    "figure": "txoria",
+    "ground": "Txoria etxe gainetik",
+    "spatial_predicate": {
+      "text": "Txoria etxe gainetik kanpora hegan egiten ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "gainetik",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Txoria etxe gainera hegan egiten ari da.",
+    "language": "eu",
+    "image": "21.png",
+    "figure": "txoria",
+    "ground": "Txoria etxe gainera",
+    "spatial_predicate": {
+      "text": "Txoria etxe gainera hegan egiten ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "gainera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mendiaren tontorrean dago.",
+    "language": "eu",
+    "image": "22.png",
+    "figure": "katua",
+    "ground": "the top of the mountain",
+    "spatial_predicate": {
+      "text": "dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "tontorrean",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mendiaren tontorretik jaisten ari da.",
+    "language": "eu",
+    "image": "23.png",
+    "figure": "helikopteroa",
+    "ground": "the top of the mountain",
+    "spatial_predicate": {
+      "text": "jaisten ari da",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "tontorretik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition] - helicopter below the building",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mendiaren tontorrera igotzen ari da.",
+    "language": "eu",
+    "image": "24.png",
+    "figure": "mendiaren tontorra",
+    "ground": "the top of the mountain",
+    "spatial_predicate": {
+      "text": "igotzen ari da",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "tontorra",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition] - Figure above Ground. Add [top] if on uppermost surface.",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Helikopteroa eraikinaren gainean dago.",
+    "language": "eu",
+    "image": "25.png",
+    "figure": "helikopteroa",
+    "ground": "eraikinaren gainean",
+    "spatial_predicate": {
+      "text": "dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "gainean",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact] - physical contact between Figure (cat) and Ground (roof)",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Helikopteroa eraikinetik behera doa.",
+    "language": "eu",
+    "image": "26.png",
+    "figure": "helikopteroa",
+    "ground": "helikopteroa eraikinetik behera",
+    "spatial_predicate": {
+      "text": "Helikopteroa eraikinetik behera doa",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Helikopteroa eraikinera igotzen ari da.",
+    "language": "eu",
+    "image": "27.png",
+    "figure": "Helikopteroa",
+    "ground": "eraikinera",
+    "spatial_predicate": {
+      "text": "Helikopteroa eraikinera igotzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "eraikinera",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition] - Cat above Ground",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mantaren azpian dago.",
+    "language": "eu",
+    "image": "28.png",
+    "figure": "katua",
+    "ground": "katua mantaren azpian",
+    "spatial_predicate": {
+      "text": "dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "azpian",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[subposition] - Figure below Ground",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mantaren azpitik ateratzen ari da.",
+    "language": "eu",
+    "image": "29.png",
+    "figure": "katua",
+    "ground": "the cat's underbelly",
+    "spatial_predicate": {
+      "text": "Katua mantaren azpitik ateratzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "azpitik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mantaren azpira doa.",
+    "language": "eu",
+    "image": "30.png",
+    "figure": "katua",
+    "ground": "the cat's tail",
+    "spatial_predicate": {
+      "text": "doa",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "azpira",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "back"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mahaiaren azpian dago.",
+    "language": "eu",
+    "image": "31.png",
+    "figure": "katua",
+    "ground": "mahaiaren azpian",
+    "spatial_predicate": {
+      "text": "dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "azpian",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[subposition] - Figure below Ground",
+      "projective": {
+        "type": "relative",
+        "value": "below"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mahaiaren azpitik ateratzen ari da.",
+    "language": "eu",
+    "image": "32.png",
+    "figure": "katua",
+    "ground": "mahaiaren azpian",
+    "spatial_predicate": {
+      "text": "katua mahaiaren azpitik ateratzen ari da",
+      "type": "verb phrase"
+    },
+    "spatial_markers": [
+      {
+        "text": "azpitik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Katua mahaiaren azpira doa.",
+    "language": "eu",
+    "image": "33.png",
+    "figure": "katua",
+    "ground": "mahaiaren azpira",
+    "spatial_predicate": {
+      "text": "Katua mahaiaren azpira doa",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "mahaiaren",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "towards"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren eskuinean dago.",
+    "language": "eu",
+    "image": "34.png",
+    "figure": "katua",
+    "ground": "The cat's left side",
+    "spatial_predicate": {
+      "text": "katua kutxaren eskuinean dago",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "kutxaren",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren eskuinera mugitzen ari da.",
+    "language": "eu",
+    "image": "35.png",
+    "figure": "katua",
+    "ground": "The cat",
+    "spatial_predicate": {
+      "text": "Katua kutxaren eskuinera mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "eskuinera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren eskuinetik mugitzen ari da.",
+    "language": "eu",
+    "image": "36.png",
+    "figure": "katua",
+    "ground": "katua",
+    "spatial_predicate": {
+      "text": "katua kutxaren eskuinetik mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "kutxaren",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren ezkerretara dago.",
+    "language": "eu",
+    "image": "37.png",
+    "figure": "katua",
+    "ground": "the left side of the cat",
+    "spatial_predicate": {
+      "text": "katua kutxaren ezkerretara dago",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "kutxaren",
+        "type": "affix"
+      },
+      {
+        "text": "ezkerretara",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren ezkerretik mugitzen ari da.",
+    "language": "eu",
+    "image": "38.png",
+    "figure": "katua",
+    "ground": "ezkerretik",
+    "spatial_predicate": {
+      "text": "katua kutxaren ezkerretik mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "ezkerretik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren ezkerretara mugitzen ari da.",
+    "language": "eu",
+    "image": "39.png",
+    "figure": "katua",
+    "ground": "The reference object, site, or region relative to which the Figure's location or motion is specified. Extract the complete noun phrase that serves as the landmark, including all determiners, modifiers, and complements. This includes any lexical elements with spatial meaning (like 'top', 'front', 'right', 'side', 'cima', 'lado', '上面') when they function as the head noun of the phrase. The entire noun phrase built around such spatial nouns (e.g., 'la cima del edificio', 'the top of the mountain', '大楼的上面') must be extracted as the complete ground.",
+    "spatial_predicate": {
+      "text": "katua kutxaren ezkerretara mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "ezkerretara",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren aurrean dago.",
+    "language": "eu",
+    "image": "40.png",
+    "figure": "katua",
+    "ground": "the cat's front",
+    "spatial_predicate": {
+      "text": "katua kutxaren aurrean dago",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "aurrean",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren aurretik mugitzen ari da.",
+    "language": "eu",
+    "image": "41.png",
+    "figure": "katua",
+    "ground": "the cat in front of the box",
+    "spatial_predicate": {
+      "text": "mugitzen ari da",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "aurretik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition] - The cat is below the box.",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren aurrera mugitzen ari da.",
+    "language": "eu",
+    "image": "42.png",
+    "figure": "katua",
+    "ground": "The reference object, site, or region relative to which the Figure's location or motion is specified. Extract the complete noun phrase that serves as the landmark, including all determiners, modifiers, and complements. This includes any lexical elements with spatial meaning (like 'top', 'front', 'right', 'side', 'cima', 'lado', '上面') when they function as the head noun of the phrase. The entire noun phrase built around such spatial nouns (e.g., 'la cima del edificio', 'the top of the mountain', '大楼的上面') must be extracted as the complete ground.",
+    "spatial_predicate": {
+      "text": "katua kutxaren aurrera mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "kutxaren",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren atzean dago.",
+    "language": "eu",
+    "image": "43.png",
+    "figure": "katua",
+    "ground": "katua",
+    "spatial_predicate": {
+      "text": "katua kutxaren atzean dago",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "atzean",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "back"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren atzetik mugitzen ari da.",
+    "language": "eu",
+    "image": "44.png",
+    "figure": "katua",
+    "ground": "the box",
+    "spatial_predicate": {
+      "text": "katua kutxaren atzetik mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "atzetik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Katua kutxaren atzera mugitzen ari da.",
+    "language": "eu",
+    "image": "45.png",
+    "figure": "katua",
+    "ground": "katua",
+    "spatial_predicate": {
+      "text": "katua kutxaren atzera mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "katua",
+        "type": "figure"
+      },
+      {
+        "text": "kutxaren",
+        "type": "ground"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Azeria etxearen aurrean dago.",
+    "language": "eu",
+    "image": "46.png",
+    "figure": "Azeria etxearen aurrean",
+    "ground": "Azeria etxearen aurrean",
+    "spatial_predicate": {
+      "text": "Azeria etxearen aurrean dago",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "aurrean",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Azeria etxearen aurretik aldentzen ari da.",
+    "language": "eu",
+    "image": "47.png",
+    "figure": "Azeria etxearen aurretik",
+    "ground": "Azeria etxearen aurretik",
+    "spatial_predicate": {
+      "text": "Azeria etxearen aurretik aldentzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "aurretik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Azeria etxearen aurrera hurbiltzen ari da.",
+    "language": "eu",
+    "image": "48.png",
+    "figure": "Azeria etxearen aurrera",
+    "ground": "Azeria etxearen aurrera",
+    "spatial_predicate": {
+      "text": "Azeria etxearen aurrera hurbiltzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "aurrera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition] - The fox is below the house.",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Azeria etxearen atzean dago.",
+    "language": "eu",
+    "image": "49.png",
+    "figure": "Azeria etxearen atzean",
+    "ground": "the back of the house",
+    "spatial_predicate": {
+      "text": "dago",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "atzean",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "absolute",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Azeria etxearen atzetik mugitzen ari da.",
+    "language": "eu",
+    "image": "50.png",
+    "figure": "Azeria etxearen atzetik",
+    "ground": "Azeria etxearen atzetik",
+    "spatial_predicate": {
+      "text": "Azeria etxearen atzetik mugitzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "azetik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Azeria etxearen atzera hurbiltzen ari da.",
+    "language": "eu",
+    "image": "51.png",
+    "figure": "Azeria etxearen atzera",
+    "ground": "Azeria etxearen atzera",
+    "spatial_predicate": {
+      "text": "Azeria etxearen atzera hurbiltzen ari da",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "atzera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition] - Figure (house) below Ground",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren iparraldera dago.",
+    "language": "eu",
+    "image": "52.png",
+    "figure": "elizaren iparraldera",
+    "ground": "elizaren iparraldera",
+    "spatial_predicate": {
+      "text": "Autoa elizaren iparraldera dago.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "iparraldera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {
+        "type": "absolute",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren iparraldetik mugitzen ari da.",
+    "language": "eu",
+    "image": "53.png",
+    "figure": "autoa",
+    "ground": "elizaren iparraldetik",
+    "spatial_predicate": {
+      "text": "Autoa elizaren iparraldetik mugitzen ari da.",
+      "type": "motion event"
+    },
+    "spatial_markers": [
+      {
+        "text": "iparraldetik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "absolute",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren iparralderantz mugitzen ari da.",
+    "language": "eu",
+    "image": "54.png",
+    "figure": "elizaren",
+    "ground": "Autoa elizaren iparralderantz mugitzen ari da.",
+    "spatial_predicate": {
+      "text": "Autoa elizaren iparralderantz mugitzen ari da.",
+      "type": "motion"
+    },
+    "spatial_markers": [
+      {
+        "text": "iparralderantz",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "absolute",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren hegoaldera dago.",
+    "language": "eu",
+    "image": "55.png",
+    "figure": "elizaren hegoaldera",
+    "ground": "the church's south",
+    "spatial_predicate": {
+      "text": "Autoa elizaren hegoaldera dago.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "elizaren",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "hegoaldera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren hegoaldetik aldentzen ari da.",
+    "language": "eu",
+    "image": "56.png",
+    "figure": "elizaren hegoaldetik",
+    "ground": "elizaren hegoaldetik",
+    "spatial_predicate": {
+      "text": "Autoa elizaren hegoaldetik aldentzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "egoaldi",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren hegoaldera hurbiltzen ari da.",
+    "language": "eu",
+    "image": "57.png",
+    "figure": "elizaren",
+    "ground": "elizaren hegoaldea",
+    "spatial_predicate": {
+      "text": "Autoa elizaren hegoaldera hurbiltzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "elizaren",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "hegoaldera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "absolute",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren ekialdera dago.",
+    "language": "eu",
+    "image": "58.png",
+    "figure": "elizaren ekialdera",
+    "ground": "elizaren ekialdera",
+    "spatial_predicate": {
+      "text": "Autoa elizaren ekialdera dago.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "ekialdera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren ekialdetik aldentzen ari da.",
+    "language": "eu",
+    "image": "59.png",
+    "figure": "elizaren ekialdetik",
+    "ground": "elizaren ekialdetik",
+    "spatial_predicate": {
+      "text": "Autoa elizaren ekialdetik aldentzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "ekialdetik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren ekialdera hurbiltzen ari da.",
+    "language": "eu",
+    "image": "60.png",
+    "figure": "elizaren ekialdera",
+    "ground": "elizaren ekialdera",
+    "spatial_predicate": {
+      "text": "Autoa elizaren ekialdera hurbiltzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "ekialdera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren mendebaldean dago.",
+    "language": "eu",
+    "image": "61.png",
+    "figure": "elizaren mendebaldean",
+    "ground": "Autoa elizaren mendebaldean dago.",
+    "spatial_predicate": {
+      "text": "Autoa elizaren mendebaldean dago",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "mendebaldean",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren mendebaldetik aldentzen ari da.",
+    "language": "eu",
+    "image": "62.png",
+    "figure": "elizaren mendebaldetik",
+    "ground": "Autoa elizaren mendebaldetik",
+    "spatial_predicate": {
+      "text": "Autoa elizaren mendebaldetik aldentzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "mendebaldetik",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "Autoa elizaren mendebaldera hurbiltzen ari da.",
+    "language": "eu",
+    "image": "63.png",
+    "figure": "elizaren",
+    "ground": "elizaren mendebaldea",
+    "spatial_predicate": {
+      "text": "Autoa elizaren mendebaldera hurbiltzen ari da.",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "elizaren",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "mendebaldera",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  }
+]

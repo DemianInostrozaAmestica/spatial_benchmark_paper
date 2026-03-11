@@ -1,0 +1,18 @@
+[
+  {
+    "dynamicity": "The temporal aspect of the spatial relation, indicating whether the relation is static or involves motion.",
+    "dynamicity_values": {
+      "static": "The Figure's spatial relation to the Ground is stable; no translational motion occurs.",
+      "source": "The Figure moves away from the Ground, which serves as the point of departure of the motion.",
+      "goal": "The Figure moves toward the Ground, which serves as the final location of the motion."
+    }
+  },
+  {
+    "output_template": {
+      "description": "Output a single JSON object with only the dynamicity field. Output only the JSON object with proper formatting. Do not output anything before or after the object. No extra keys, no comments.",
+      "template": {
+        "dynamicity": ""
+      }
+    }
+  }
+]

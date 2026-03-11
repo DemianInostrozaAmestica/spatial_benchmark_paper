@@ -1,0 +1,1700 @@
+[
+  {
+    "sentence": "Māo zài hézi lǐ.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi lǐ",
+    "spatial_predicate": {
+      "text": "zài ... lǐ",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zai",
+        "type": "adposition"
+      },
+      {
+        "text": "li",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi lǐ xiàng wài tiào.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi lǐ",
+    "spatial_predicate": {
+      "text": "cóng ... lǐ tiào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "lǐ",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][closed]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi lǐ tiào.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi lǐ",
+    "spatial_predicate": {
+      "text": "tiào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hézi lǐ",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][-containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Yú zài yúgāng lǐ.",
+    "language": "zh",
+    "figure": "yú",
+    "ground": "yúgāng lǐ",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "lǐ",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][closed]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái bǎ yú cóng yúgāng lǐ ná le chūlái.",
+    "language": "zh",
+    "figure": "yú",
+    "ground": "yúgāng lǐ",
+    "spatial_predicate": {
+      "text": "ná le chūlái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "lǐ",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái bǎ yú fàng jìn yúgāng.",
+    "language": "zh",
+    "figure": "yú",
+    "ground": "yúgāng",
+    "spatial_predicate": {
+      "text": "fàng jìn",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "jìn",
+        "type": "adposition"
+      },
+      {
+        "text": "yúgāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[-contact][containment][closed]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài fángzi lǐ.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "fángzi lǐ",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zai",
+        "type": "adposition"
+      },
+      {
+        "text": "li",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo cóng fángzi xiàng wài tiào.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "fángzi",
+    "spatial_predicate": {
+      "text": "cóng fángzi xiàng wài tiào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "xiàng wài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng fángzi lǐmiàn pá.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "fángzi lǐmiàn",
+    "spatial_predicate": {
+      "text": "xiàng...lǐmiàn pá",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "lǐmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][-containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Cāngying zài fángzi lǐ fēi.",
+    "language": "zh",
+    "figure": "zài fángzi",
+    "ground": "fángzi lǐ",
+    "spatial_predicate": {
+      "text": "zài ... lǐ",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "lǐ",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Cāngying cóng fángzi fēi le chūqù.",
+    "language": "zh",
+    "figure": "cāngying",
+    "ground": "fángzi",
+    "spatial_predicate": {
+      "text": "fēi le chūqù",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "chū",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Cāngying fēi jìn le fángzi lǐ.",
+    "language": "zh",
+    "figure": "fángzi",
+    "ground": "fángzi lǐ",
+    "spatial_predicate": {
+      "text": "fēi jìn le",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "lǐ",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][-contact][containment][open]",
+      "projective": {
+        "type": "intrinsic",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Cítiě xī zài bīngxiāng mén shàng.",
+    "language": "zh",
+    "figure": "bīngxiāng mén",
+    "ground": "bīngxiāng mén shàng",
+    "spatial_predicate": {
+      "text": "xī zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "shàng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái bǎ cítiě cóng bīngxiāng shàng ná le xiàlái.",
+    "language": "zh",
+    "figure": "cítiě",
+    "ground": "bīngxiāng shàng",
+    "spatial_predicate": {
+      "text": "ná le xiàlái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "shàng",
+        "type": "adposition"
+      },
+      {
+        "text": "xiàlái",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-superposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái xiǎng bǎ cítiě xī zài bīngxiāng shàng.",
+    "language": "zh",
+    "figure": "cítiě",
+    "ground": "bīngxiāng shàng",
+    "spatial_predicate": {
+      "text": "xī zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "shàng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Niǎo zài dì shàng.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "dì shàng",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "shàng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": ""
+    }
+  },
+  {
+    "sentence": "Niǎo cóng dì shàng qǐfēi.",
+    "language": "zh",
+    "figure": "cóng dì shàng",
+    "ground": "dì shàng",
+    "spatial_predicate": {
+      "text": "cóng ... qǐfēi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "shàng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Niǎo luò zài dì shàng.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "dì shàng",
+    "spatial_predicate": {
+      "text": "luò zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "shàng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": ""
+    }
+  },
+  {
+    "sentence": "Niǎo zài fángzi shàngfāng fēi.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "fángzi shàngfāng",
+    "spatial_predicate": {
+      "text": "zài...shàngfāng",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "shàngfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][superposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Niǎo cóng fángzi shàngfāng xiàng xiàfāng fǔchōng.",
+    "language": "zh",
+    "figure": "cóng fángzi",
+    "ground": "fángzi shàngfāng",
+    "spatial_predicate": {
+      "text": "cóng...xiàng...fǔchōng",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "shàngfāng",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "xiàfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][-superposition][subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Niǎo fēi dào le fángzi shàngmiàn.",
+    "language": "zh",
+    "figure": "fángzi shàngmiàn",
+    "ground": "fángzi shàngmiàn",
+    "spatial_predicate": {
+      "text": "fēi dào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "dào",
+        "type": "adposition"
+      },
+      {
+        "text": "shàngmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][-superposition][top]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Zhíshēngjī fēi zài dàlóu de shàngmiàn.",
+    "language": "zh",
+    "figure": "Zhíshēngjī",
+    "ground": "dàlóu de shàngmiàn",
+    "spatial_predicate": {
+      "text": "fēi zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "shàngmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-contact][superposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Zhíshēngjī cóng dàlóu de dǐngbù wǎng xià fēi.",
+    "language": "zh",
+    "figure": "Zhíshēngjī",
+    "ground": "dàlóu de dǐngbù",
+    "spatial_predicate": {
+      "text": "wǎng xià fēi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "dǐngbù",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "wǎng",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][superposition]",
+      "projective": ""
+    }
+  },
+  {
+    "sentence": "Zhíshēngjī zhèngzài wǎng dàlóu dǐngbù fēi.",
+    "language": "zh",
+    "figure": "Zhíshēngjī",
+    "ground": "dàlóu dǐngbù",
+    "spatial_predicate": {
+      "text": "fēi",
+      "type": "lexical verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "wǎng",
+        "type": "adposition"
+      },
+      {
+        "text": "dǐngbù",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][-contact][superposition]",
+      "projective": {
+        "type": "intrinsic",
+        "value": "up"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài shāndǐng shàng.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "shāndǐng shàng",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "shàng",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][superposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng shāndǐng xiàng xià zǒu.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "shāndǐng",
+    "spatial_predicate": {
+      "text": "cóng shāndǐng xiàng xià zǒu",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "shāndǐng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng shāndǐng pá.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "shāndǐng",
+    "spatial_predicate": {
+      "text": "xiàng shāndǐng pá",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàng",
+        "type": "adposition"
+      },
+      {
+        "text": "shāndǐng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "intrinsic",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài tǎnzi xià.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "tǎnzi xià",
+    "spatial_predicate": {
+      "text": "zài ... xià",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zai",
+        "type": "adposition"
+      },
+      {
+        "text": "xia",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng tǎnzi xià zuān le chūlái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "tǎnzi xià",
+    "spatial_predicate": {
+      "text": "cóng...zuān le chūlái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "xià",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo zuān dào le tǎnzi xià.",
+    "language": "zh",
+    "figure": "tǎnzi",
+    "ground": "tǎnzi xià",
+    "spatial_predicate": {
+      "text": "zuān dào le",
+      "type": "verb"
+    },
+    "spatial_markers": [],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact][-containment][subposition]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài zhuōzi xià.",
+    "language": "zh",
+    "figure": "zhuōzi",
+    "ground": "zhuozizi xia",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "xià",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[subposition]",
+      "projective": ""
+    }
+  },
+  {
+    "sentence": "Māo cóng zhuōzi xiàfāng pá chūlái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "zhuozizi xiafang",
+    "spatial_predicate": {
+      "text": "cóng... pá chūlái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "xiàfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo pá dào le zhuōzi xiàmiàn.",
+    "language": "zh",
+    "figure": "zhuōzi",
+    "ground": "zhuozizi xiamiàn",
+    "spatial_predicate": {
+      "text": "pá dào le",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "dào",
+        "type": "adposition"
+      },
+      {
+        "text": "xiàmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo zài hézi de yòucè.",
+    "language": "zh",
+    "figure": "zài hézi de yòucè",
+    "ground": "hézi de yòucè",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "yòucè",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-contact][right]",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi de yòubiān pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de yòubiān",
+    "spatial_predicate": {
+      "text": "cóng ... pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "yòubiān",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "Māo pǎo xiàng hézi de yòucè.",
+    "language": "zh",
+    "figure": "hézi de yòucè",
+    "ground": "hézi de yòucè",
+    "spatial_predicate": {
+      "text": "pǎo xiàng",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàng",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "yòucè",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "right"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài hézi zuǒbiān.",
+    "language": "zh",
+    "figure": "zéi",
+    "ground": "hézi zuǒbiān",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "zuǒbiān",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi de zuǒcè pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de zuǒcè",
+    "spatial_predicate": {
+      "text": "cóng ... pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "zuǒcè",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment]",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi de zuǒcè pǎo lái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de zuǒcè",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "lexical verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "zuǒcè",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài hézi qiánmiàn.",
+    "language": "zh",
+    "figure": "zéi qiánmiàn",
+    "ground": "hézi qiánmiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zai",
+        "type": "adposition"
+      },
+      {
+        "text": "qianmian",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][superposition]",
+      "projective": {
+        "type": "intrinsic",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi qiánmiàn pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi qiánmiàn",
+    "spatial_predicate": {
+      "text": "cóng...qiánmiàn pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "qiánmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi qiánmiàn pǎo lái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi qiánmiàn",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hézi",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "qiánmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[-contact]",
+      "projective": {
+        "type": "intrinsic",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài hézi hòumiàn.",
+    "language": "zh",
+    "figure": "hēizi hòumiàn",
+    "ground": "hézi hòumiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zai",
+        "type": "adposition"
+      },
+      {
+        "text": "hòumiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][-superposition][-subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "back"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi de hòufāng pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de hòufāng",
+    "spatial_predicate": {
+      "text": "cóng ... pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "hòufāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "back"
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi de hòucè pǎo lái.",
+    "language": "zh",
+    "figure": "māo xiàng hézi de hòucè",
+    "ground": "hézi de hòucè",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "lexical verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "hòucè",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Húli zài fángzi qiánmiàn.",
+    "language": "zh",
+    "figure": "fángzi",
+    "ground": "fángzi qiánmiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "qiánmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][-superposition][-subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Húli cóng fángzi de qiánfāng líkāi.",
+    "language": "zh",
+    "figure": "Húli",
+    "ground": "fángzi de qiánfāng",
+    "spatial_predicate": {
+      "text": "cóng ... líkāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "qiánfāng",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "líkāi",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Húli xiàng fángzi de qiánfāng pǎo lái.",
+    "language": "zh",
+    "figure": "Húli",
+    "ground": "fángzi de qiánfāng",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "lexical verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "qiánfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Húli zài fángzi de hòumiàn.",
+    "language": "zh",
+    "figure": "fángzi",
+    "ground": "fángzi de hòumiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "hòumiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "back"
+      }
+    }
+  },
+  {
+    "sentence": "Húli cóng fángzi de hòufāng pǎo kāi.",
+    "language": "zh",
+    "figure": "húli",
+    "ground": "fángzi de hòufāng",
+    "spatial_predicate": {
+      "text": "pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "hòufāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Húli xiàng fángzi de hòufāng pǎo lái.",
+    "language": "zh",
+    "figure": "húli",
+    "ground": "fángzi de hòufāng",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "lexical verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "hòufāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "goal",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de běimiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de běimiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "běimiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-contact]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de běifāng shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de běifāng",
+    "spatial_predicate": {
+      "text": "cóng ... shǐ lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "běifāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "absolute",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de běifāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de běifāng",
+    "spatial_predicate": {
+      "text": "shǐ lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "běifāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de nánmiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de nánmiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zai",
+        "type": "adposition"
+      },
+      {
+        "text": "nanmian",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de nánfāng shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de nánfāng",
+    "spatial_predicate": {
+      "text": "cóng ... shǐ lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "nánfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de nánfāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de nánfāng",
+    "spatial_predicate": {
+      "text": "shǐ lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàng",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de dōngmiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de dōngmiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "dōngmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de dōngcè shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de dōngcè",
+    "spatial_predicate": {
+      "text": "shǐ lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][-superposition]",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de dōngfāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de dōngfāng",
+    "spatial_predicate": {
+      "text": "shǐ lái",
+      "type": "lexical verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "adposition"
+      },
+      {
+        "text": "dōngfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de xīmiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de xīmiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      },
+      {
+        "text": "xīmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][-superposition][-subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de xīfāng shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de xīfāng",
+    "spatial_predicate": {
+      "text": "cóng ... shǐ lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "cóng",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "xīfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][-containment][-attachment][-superposition][-subposition]",
+      "projective": {
+        "type": "absolute",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de xīfāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de xīfāng",
+    "spatial_predicate": {
+      "text": "shǐ lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàng",
+        "type": "adposition"
+      },
+      {
+        "text": "de",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  }
+]

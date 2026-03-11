@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\resizebox{\linewidth}{!}{
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+\multirow{2}{*}{\textbf{Model}} & \multicolumn{2}{c}{\textbf{Spanish}} & \multicolumn{2}{c}{\textbf{Basque}} & \multicolumn{2}{c}{\textbf{Chinese}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+ & \textit{Gram} & \textit{Sem} & \textit{Gram} & \textit{Sem} & \textit{Gram} & \textit{Sem} \\ \midrule
+\textbf{Claude-3.5-Haiku} & 90.0 & 74.7 & 76.9 & 73.4 & 82.7 & 65.9 \\
+\textbf{Gpt-4O-Mini} & 77.4 & 53.2 & 57.0 & 45.4 & 74.1 & 47.6 \\
+\textbf{Qwen-2.5-Vl-7B-Instruct} & 80.6 & 46.4 & 61.4 & 35.4 & 55.8 & 31.8 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Grammatical vs Semantic accuracy (\%).}
+\label{tab:sem_gram}
+\end{table}

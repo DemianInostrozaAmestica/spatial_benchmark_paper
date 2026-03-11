@@ -1,0 +1,32 @@
+[
+  {
+    "stasis": "The spatial relationship between Figure and Ground. ALWAYS include both 'configuration' and 'projective' keys.",
+    "dynamic_rule": "For motion: if Figure moves AWAY FROM Ground, describe INITIAL state; if TOWARD Ground, describe FINAL state."
+  },
+  {
+    "configuration": "Topological relationship as concatenated primitives in brackets (e.g., '[+contact][containment][open]'). Contact ([+contact] or [-contact]) must ALWAYS be first. Use empty string if projective is used.",
+    "values": {
+      "contact": "[+contact] or [-contact] - physical contact between Figure and Ground. ALWAYS first.",
+      "containment": "[containment][open] (partial enclosure) or [containment][closed] (full enclosure)",
+      "attachment": "[attachment] - mechanically fastened",
+      "superposition": "[superposition] - Figure above Ground. Add [top] if on uppermost surface.",
+      "subposition": "[subposition] - Figure below Ground"
+    }
+  },
+  {
+    "projective": "Angular relationships via frames of reference. If configuration is used, include this key with empty strings.",
+    "type": "'absolute' (fixed bearings), 'relative' (viewer-dependent), or 'intrinsic' (object's inherent parts)",
+    "value": "north | south | east | west | left | right | front | back"
+  },
+  {
+    "output": {
+    "description": "Output a single JSON object with the root key 'stasis'. Inside 'stasis', you must include both 'configuration' and 'projective' keys. STRICTLY ONLY ONE of these two fields must be filled out; the other must remain as an empty string (for configuration) or an object with empty strings (for projective). Do not output anything before or after the object.",
+      "template": {
+        "stasis": {
+          "configuration": "",
+          "projective": { "type": "", "value": "" }
+        }
+      }
+    }
+  }
+]

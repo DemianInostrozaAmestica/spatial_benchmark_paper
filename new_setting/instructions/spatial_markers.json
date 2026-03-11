@@ -1,0 +1,24 @@
+[
+  {
+    "spatial_markers": "A list of elements that encode the spatial relationship between a figure (the entity whose location or motion is being described) and a ground (the reference object). Only include elements that are grammatically linked to a ground NP. Each marker is recorded separately with 'text' and 'type'. Markers must be listed in their order of appearance in the sentence. If the construction has no spatial markers, the entire field should be an empty list []."  },
+  {
+    "spatial_marker_types": {
+      "adposition": "Prepositions, postpositions, or fixed multi-word constructions that have grammaticalized as inseparable units (e.g., 'on', 'in', 'at', 'on top of', 'encima de', '在'). When contractions or fused forms incorporate elements that belong to the ground NP (e.g., Spanish 'del' = 'de' + 'el'), report only the spatial marker portion (e.g., 'de'), while the ground NP element remains part of the ground. For multi-word adpositions, determine if the expression is grammaticalized as a fixed unit: if it does not accept internal modification (e.g., 'on top of', 'encima de'), mark it as a single adposition; if the spatial noun retains nominal behavior and accepts modification (e.g., 'on the top of', 'en la cima de'), separate the adposition from the spatial noun.",
+      "affix": "Case markers or other morphological affixes that encode spatial meaning (e.g., Latin ablative '-o', accusative '-um', Basque inessive '-n').",
+      "spatial_noun": "Lexical nouns with spatial meaning that function as the head of the ground NP. Extract only the stem or head noun itself (e.g., 'top', 'cima', '上面', 'gain'), excluding determiners, modifiers, and inflectional morphology. Examples: 'cima' (from 'la cima del edificio'), 'gain' (from 'mahaiaren gainean')."
+    }
+  },
+  {
+    "output_template": {
+      "description": "Output a single JSON object with only the spatial_markers field. Output only the JSON object with proper formatting. Do not output anything before or after the object. No extra keys, no comments.",
+      "template": {
+        "spatial_markers": [
+          {
+            "text": "",
+            "type": ""
+          }
+        ]
+      }
+    }
+  }
+]

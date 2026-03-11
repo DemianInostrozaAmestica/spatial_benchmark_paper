@@ -1,0 +1,158 @@
+{
+  "claude_3.5_sonnet_zh": {
+    "[absolute][west]": {
+      "mean": 0.8333333333333334,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][south]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][back]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][front]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][left]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][right]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[intrinsic][front]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[intrinsic][back]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][north]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][east]": {
+      "mean": 0.8333333333333334,
+      "std": 0.0,
+      "n": 3
+    }
+  },
+  "gpt_4o_zh": {
+    "[absolute][west]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][south]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][back]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][front]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][left]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][right]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[intrinsic][front]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[intrinsic][back]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][north]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][east]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    }
+  },
+  "qwen2.5_vl_72b_instruct_zh": {
+    "[absolute][west]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][south]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][back]": {
+      "mean": 0.16666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][front]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][left]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[relative][right]": {
+      "mean": 0.16666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[intrinsic][front]": {
+      "mean": 0.16666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[intrinsic][back]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][north]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[absolute][east]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    }
+  }
+}

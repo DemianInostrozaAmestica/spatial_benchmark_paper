@@ -1,0 +1,515 @@
+{
+  "claude_3.5_sonnet_es": {
+    "[-contact][containment][closed]": {
+      "mean": 0.7777777777777778,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.7407407407407407,
+      "std": 0.02566001196398334,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.7777777777777778,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.7222222222222222,
+      "std": 0.09622504486493767,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 0.8333333333333334,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.8,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.9555555555555556,
+      "std": 0.03849001794597504,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.37037037037037035,
+      "std": 0.06415002990995841,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.7037037037037037,
+      "std": 0.12830005981991682,
+      "n": 3
+    }
+  },
+  "claude_3.5_sonnet_eu": {
+    "[-contact][containment][closed]": {
+      "mean": 0.5185185185185185,
+      "std": 0.06415002990995845,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.4,
+      "std": 0.07698003589195009,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.8148148148148148,
+      "std": 0.06415002990995838,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.8333333333333334,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 0.8333333333333334,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.8,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.5333333333333333,
+      "std": 0.11547005383792512,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.8,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.5555555555555556,
+      "std": 0.0,
+      "n": 3
+    }
+  },
+  "claude_3.5_sonnet_zh": {
+    "[-contact][containment][closed]": {
+      "mean": 0.5555555555555556,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.8,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.9555555555555556,
+      "std": 0.03849001794597504,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 0.8,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.7333333333333334,
+      "std": 0.11547005383792519,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.4666666666666667,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.6,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.7777777777777778,
+      "std": 0.0,
+      "n": 3
+    }
+  },
+  "gpt_4o_es": {
+    "[-contact][containment][closed]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.7407407407407407,
+      "std": 0.12830005981991682,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 0.4814814814814815,
+      "std": 0.3059761415158946,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.43333333333333335,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.888888888888889,
+      "std": 0.07698003589195009,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.7407407407407407,
+      "std": 0.06415002990995845,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.7777777777777778,
+      "std": 0.09622504486493767,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.6296296296296297,
+      "std": 0.06415002990995838,
+      "n": 3
+    }
+  },
+  "gpt_4o_eu": {
+    "[-contact][containment][closed]": {
+      "mean": 0.7037037037037037,
+      "std": 0.06415002990995845,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.35555555555555557,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.9444444444444444,
+      "std": 0.0962250448649376,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.8666666666666666,
+      "std": 0.03849001794597504,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 0.6296296296296297,
+      "std": 0.06415002990995838,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.4444444444444445,
+      "std": 0.01924500897298752,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.8518518518518519,
+      "std": 0.03207501495497916,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.8,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.5407407407407407,
+      "std": 0.04625924443258072,
+      "n": 3
+    }
+  },
+  "gpt_4o_zh": {
+    "[-contact][containment][closed]": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.6851851851851852,
+      "std": 0.1697250257391052,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.6296296296296297,
+      "std": 0.12830005981991682,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 0.3666666666666667,
+      "std": 0.17320508075688773,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.41111111111111115,
+      "std": 0.01924500897298752,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.47777777777777775,
+      "std": 0.1347150628109127,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.7000000000000001,
+      "std": 0.17320508075688776,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.4,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.3333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.7777777777777778,
+      "std": 0.0,
+      "n": 3
+    }
+  },
+  "qwen2.5_vl_72b_instruct_es": {
+    "[-contact][containment][closed]": {
+      "mean": 0.37037037037037035,
+      "std": 0.06415002990995841,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.26666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.7777777777777778,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.5370370370370371,
+      "std": 0.03207501495497923,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.5555555555555556,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.8,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.4444444444444444,
+      "std": 0.09622504486493763,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.8296296296296296,
+      "std": 0.05132002392796668,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.8888888888888888,
+      "std": 0.0,
+      "n": 3
+    }
+  },
+  "qwen2.5_vl_72b_instruct_eu": {
+    "[-contact][containment][closed]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.26666666666666666,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.7407407407407407,
+      "std": 0.03207501495497923,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.7444444444444445,
+      "std": 0.09622504486493767,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 0.6333333333333333,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.37777777777777777,
+      "std": 0.07698003589195011,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.562962962962963,
+      "std": 0.12830005981991685,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.3888888888888889,
+      "std": 0.09622504486493763,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.45925925925925926,
+      "std": 0.05132002392796671,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.5555555555555556,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.9629629629629629,
+      "std": 0.06415002990995845,
+      "n": 3
+    }
+  },
+  "qwen2.5_vl_72b_instruct_zh": {
+    "[-contact][containment][closed]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition][top]": {
+      "mean": 0.5777777777777777,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][closed]": {
+      "mean": 0.7777777777777778,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition]": {
+      "mean": 0.9629629629629629,
+      "std": 0.06415002990995845,
+      "n": 3
+    },
+    "[+contact][subposition]": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][superposition]": {
+      "mean": 0.5555555555555556,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][superposition][top]": {
+      "mean": 0.6666666666666667,
+      "std": 0.0,
+      "n": 3
+    },
+    "[-contact][subposition]": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][attachment]": {
+      "mean": 0.4888888888888889,
+      "std": 0.01924500897298752,
+      "n": 3
+    },
+    "[-contact][containment][open]": {
+      "mean": 0.4444444444444444,
+      "std": 0.0,
+      "n": 3
+    },
+    "[+contact][containment][open]": {
+      "mean": 0.8888888888888888,
+      "std": 0.0,
+      "n": 3
+    }
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+  "spatial_predicate": "The predicate that expresses the static relation or motion event linking Figure and Ground. Extract the complete predicate as it appears in the sentence, including all its grammatical elements and any complements that are part of the verbal unit itself. Do NOT include spatial markers that are connected to the Ground. Includes both 'text' (the surface form) and 'type' (grammatical category). If the construction does not have a spatial predicate, the entire field should be an empty string \"\"."
+
+  },
+  {
+    "spatial_predicate_type": {
+      "verb": "Lexical verbs that denote actions, states, or processes (e.g., lies, sits, runs, goes, remains).",
+      "copula": "Grammatical elements that link the figure to the ground, typically expressing attribution rather than action (e.g., is, was)."
+    }
+  },
+  {
+    "output_template": {
+      "description": "Output a single JSON object with only the spatial_predicate field. Output only the JSON object with proper formatting. Do not output anything before or after the object. No extra keys, no comments.",
+      "template": {
+        "spatial_predicate": {
+          "text": "",
+          "type": ""
+        }
+      }
+    }
+  }
+]

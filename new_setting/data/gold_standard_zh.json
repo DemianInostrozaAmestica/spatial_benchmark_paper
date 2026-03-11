@@ -1,0 +1,1832 @@
+[{
+  "sentence": "Māo zài hézi lǐ",
+  "translation": "The cat is in the box.",
+  "language": "zh",
+  "figure": "Māo",
+  "ground": "hézi lǐ",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[+contact][containment][open]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo cóng hézi lǐ tiào.",
+  "translation": "The cat jumps from the box.",
+  "language": "zh",
+  "figure": "Māo",
+  "ground": "hézi lǐ",
+  "spatial_predicate": {
+    "text": "tiào",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[+contact][containment][open]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo xiàng hézi lǐ tiào.",
+  "translation": "The cat jumps into the box.",
+  "language": "zh",
+  "figure": "Māo",
+  "ground": "hézi lǐ",
+  "spatial_predicate": {
+    "text": "tiào",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[+contact][containment][open]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+
+{
+  "sentence": "Yú zài yúgāng lǐ.",
+  "translation": "The fish is in the fishbowl.",
+  "language": "zh",
+  "figure": "Yú",
+  "ground": "yúgāng lǐ",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[-contact][containment][open]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Xiǎo nánhái bǎ yú cóng yúgāng lǐ ná le chūlái.",
+  "translation": "The little boy took the fish out of the fishbowl.",
+  "language": "zh",
+  "figure": "yú",
+  "ground": "yúgāng lǐ",
+  "spatial_predicate": {
+    "text": "ná le chūlái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[-contact][containment][open]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Xiǎo nánhái bǎ yú fàng jìn yúgāng.",
+  "translation": "The little boy put the fish into the fishbowl.",
+  "language": "zh",
+  "figure": "yú",
+  "ground": "yúgāng",
+  "spatial_predicate": {
+    "text": "fàng jìn",
+    "type": "verb"
+  },
+  "spatial_markers": [],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[-contact][containment][open]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+
+{
+  "sentence": "Māo zài fángzi lǐ.",
+  "translation": "The cat is in the house.",
+  "language": "zh",
+  "figure": "Māo",
+  "ground": "fángzi lǐ",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[+contact][containment][closed]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo cóng fángzi tiào.",
+  "translation": "The cat leaves the house.",
+  "language": "zh",
+  "figure": "Māo",
+  "ground": "fángzi",
+  "spatial_predicate": {
+    "text": "tiào",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[+contact][containment][closed]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo xiàng fángzi lǐmiàn pá.",
+  "translation": "The cat crawls into the house",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "fángzi lǐmiàn",
+  "spatial_predicate": {
+    "text": "pá",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[+contact][containment][closed]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+
+
+{
+  "sentence": "Cāngying zài fángzi lǐ fēi.",
+  "translation": "The fly flies in the house.",
+  "language": "zh",
+  "figure": "Cāngying",
+  "ground": "fángzi lǐ",
+  "spatial_predicate": {
+    "text": "fēi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[-contact][containment][closed]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Cāngying cóng fángzi fēi le chūqù.",
+  "translation": "The fly flew out of the house.",
+  "language": "zh",
+  "figure": "Cāngying",
+  "ground": "fángzi",
+  "spatial_predicate": {
+    "text": "fēi le chūqù",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[-contact][containment][closed]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Cāngying fēi jìn le fángzi lǐ.",
+  "translation": "The fly flew into the house",
+  "language": "zh",
+  "figure": "cāngying",
+  "ground": "fángzi lǐ",
+  "spatial_predicate": {
+    "text": "fēi jìn le",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "lǐ",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[-contact][containment][closed]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+
+
+{
+  "sentence": "Cítiě xī zài bīngxiāng mén shàng.",
+  "translation": "The magnet is stuck on the refrigerator door",
+  "language": "zh",
+  "figure": "cítiě",
+  "ground": "bīngxiāng mén shàng",
+  "spatial_predicate": {
+    "text": "xī",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "shàng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[+contact][attachment]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Xiǎo nánhái bǎ cítiě cóng bīngxiāng shàng ná le xiàlái.",
+  "translation": "The little boy took the magnet off the refrigerator",
+  "language": "zh",
+  "figure": "cítiě",
+  "ground": "bīngxiāng shàng",
+  "spatial_predicate": {
+    "text": "ná le xiàlái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "shàng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[+contact][attachment]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Xiǎo nánhái xiǎng bǎ cítiě xī zài bīngxiāng shàng.",
+  "translation": "The little boy wants to stick the magnet on the refrigerator",
+  "language": "zh",
+  "figure": "cítiě",
+  "ground": "bīngxiāng shàng",
+  "spatial_predicate": {
+    "text": "xiǎng xī",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "shàng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[+contact][attachment]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+
+{
+  "sentence": "Niǎo zài dì shàng.",
+  "translation": "The bird is on the ground",
+  "language": "zh",
+  "figure": "niǎo",
+  "ground": "dì shàng",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "shàng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[+contact][superposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Niǎo cóng dì shàng qǐfēi.",
+  "translation": "The bird takes off from the ground",
+  "language": "zh",
+  "figure": "niǎo",
+  "ground": "dì shàng",
+  "spatial_predicate": {
+    "text": "qǐfēi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "shàng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[+contact][superposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Niǎo luò zài dì shàng.",
+  "translation": "The bird lands on the ground",
+  "language": "zh",
+  "figure": "niǎo",
+  "ground": "dì shàng",
+  "spatial_predicate": {
+    "text": "luò",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "shàng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[+contact][superposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+{
+  "sentence": "Niǎo zài fángzi shàngfāng fēi.",
+  "translation": "The bird flies above the house",
+  "language": "zh",
+  "figure": "niǎo",
+  "ground": "fángzi shàngfāng",
+  "spatial_predicate": {
+    "text": "fēi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "shàngfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[-contact][superposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Niǎo cóng fángzi shàngfāng fǔchōng.",
+  "translation": "The bird dives from above the house downward",
+  "language": "zh",
+  "figure": "niǎo",
+  "ground": "fángzi shàngfāng",
+  "spatial_predicate": {
+    "text": "fǔchōng",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "shàngfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[-contact][superposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Niǎo fēi dào le fángzi shàngmiàn.",
+  "translation": "The bird flew to above the house",
+  "language": "zh",
+  "figure": "niǎo",
+  "ground": "fángzi shàngmiàn",
+  "spatial_predicate": {
+    "text": "fēi dào le",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "shàngmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[-contact][superposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+    
+{
+  "sentence": "Zhíshēngjī fēi zài dàlóu de shàngmiàn.",
+  "translation": "The helicopter is flying above the building",
+  "language": "zh",
+  "figure": "zhíshēngjī",
+  "ground": "dàlóu de shàngmiàn",
+  "spatial_predicate": {
+    "text": "fēi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "shàngmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[-contact][superposition][top]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+{
+  "sentence": "Zhíshēngjī cóng dàlóu de dǐngbù fēi.",
+  "translation": "The helicopter flies from the top of the building",
+  "language": "zh",
+  "figure": "Zhíshēngjī",
+  "ground": "dàlóu de dǐngbù",
+  "spatial_predicate": {
+    "text": "fēi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "dǐngbù",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[-contact][superposition][top]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Zhíshēngjī zhèngzài wǎng dàlóu dǐngbù fēi.",
+  "translation": "The helicopter is flying toward the top of the building",
+  "language": "zh",
+  "figure": "zhíshēngjī",
+  "ground": "dàlóu dǐngbù",
+  "spatial_predicate": {
+    "text": "zhèngzài fēi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "wǎng",
+      "type": "adposition"
+    },
+    {
+      "text": "dǐngbù",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[-contact][superposition][top]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+{
+  "sentence": "Māo zài shāndǐng shàng.",
+  "translation": "The cat is on the mountaintop",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "shāndǐng shàng",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "shàng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[+contact][superposition][top]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo cóng shāndǐng zǒu.",
+  "translation": "The cat walks from the mountaintop",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "shāndǐng",
+  "spatial_predicate": {
+    "text": "zǒu",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[+contact][superposition][top]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo xiàng shāndǐng pá.",
+  "translation": "The cat crawls towards the top of the mountain.",
+  "language": "zh",
+  "figure": "Māo",
+  "ground": "shāndǐng",
+  "spatial_predicate": {
+    "text": "pá",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[+contact][superposition][top]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+{
+  "sentence": "Māo zài tǎnzi xià.",
+  "translation": "The cat is under the blanket",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "tǎnzi xià",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "xià",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[+contact][subposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo cóng tǎnzi xià zuān le chūlái.",
+  "translation": "The cat burrowed out from under the blanket",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "tǎnzi xià",
+  "spatial_predicate": {
+    "text": "zuān le chūlái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "xià",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[+contact][subposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo zuān dào le tǎnzi xià.",
+  "translation": "The cat burrowed under the blanket",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "tǎnzi xià",
+  "spatial_predicate": {
+    "text": "zuān dào le",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xià",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[+contact][subposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+{
+  "sentence": "Māo zài zhuōzi xià.",
+  "translation": "The cat is under the table.",
+  "language": "zh",
+  "figure": "Māo",
+  "ground": "zhuōzi xià",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "xià",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "[-contact][subposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo cóng zhuōzi xiàfāng pá chūlái.",
+  "translation": "The cat crawls out from under the table",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "zhuōzi xiàfāng",
+  "spatial_predicate": {
+    "text": "pá chūlái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "xiàfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "[-contact][subposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+{
+  "sentence": "Māo pá dào le zhuōzi xiàmiàn.",
+  "translation": "The cat crawled to under the table",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "zhuōzi xiàmiàn",
+  "spatial_predicate": {
+    "text": "pá dào le",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "[-contact][subposition]",
+    "projective": {
+      "type": "",
+      "value": ""
+    }
+  }
+},
+
+
+{
+  "sentence": "Māo zài hézi de yòucè.",
+  "translation": "The cat is on the right side of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi de yòucè",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "yòucè",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "right"
+    }
+  }
+},
+{
+  "sentence": "Māo cóng hézi de yòubiān pǎo kāi.",
+  "translation": "The cat runs away from the right side of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi de yòubiān",
+  "spatial_predicate": {
+    "text": "pǎo kāi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "yòubiān",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "right"
+    }
+  }
+},
+{
+  "sentence": "Māo pǎo xiàng hézi de yòucè.",
+  "translation": "The cat runs toward the right side of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi de yòucè",
+  "spatial_predicate": {
+    "text": "pǎo",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "yòucè",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "right"
+    }
+  }
+},
+
+
+
+{
+  "sentence": "Māo zài hézi zuǒbiān.",
+  "translation": "The cat is to the left of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi zuǒbiān",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "zuǒbiān",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "left"
+    }
+  }
+},
+{
+  "sentence": "Māo cóng hézi de zuǒcè pǎo kāi.",
+  "translation": "The cat runs away from the left side of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi de zuǒcè",
+  "spatial_predicate": {
+    "text": "pǎo kāi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "zuǒcè",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "left"
+    }
+  }
+},
+{
+  "sentence": "Māo xiàng hézi de zuǒcè pǎo lái.",
+  "translation": "The cat runs toward the left side of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi de zuǒcè",
+  "spatial_predicate": {
+    "text": "pǎo lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "zuǒcè",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "left"
+    }
+  }
+},
+
+
+{
+  "sentence": "Māo zài hézi qiánmiàn.",
+  "translation": "The cat is in front of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi qiánmiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "qiánmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "front"
+    }
+  }
+},
+{
+  "sentence": "Māo cóng hézi qiánmiàn pǎo kāi.",
+  "translation": "The cat runs away from the front of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi qiánmiàn",
+  "spatial_predicate": {
+    "text": "pǎo kāi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "qiánmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "front"
+    }
+  }
+},
+{
+  "sentence": "Māo xiàng hézi qiánmiàn pǎo lái.",
+  "translation": "The cat runs toward the front of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi qiánmiàn",
+  "spatial_predicate": {
+    "text": "pǎo lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "qiánmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "front"
+    }
+  }
+},
+
+
+{
+  "sentence": "Māo zài hézi hòumiàn.",
+  "translation": "The cat is behind the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi hòumiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "hòumiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "back"
+    }
+  }
+},
+{
+  "sentence": "Māo cóng hézi de hòufāng pǎo kāi.",
+  "translation": "The cat runs away from the back of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi de hòufāng",
+  "spatial_predicate": {
+    "text": "pǎo kāi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "hòufāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "back"
+    }
+  }
+},
+{
+  "sentence": "Māo xiàng hézi de hòucè pǎo lái.",
+  "translation": "The cat runs toward the back side of the box",
+  "language": "zh",
+  "figure": "māo",
+  "ground": "hézi de hòucè",
+  "spatial_predicate": {
+    "text": "pǎo lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "hòucè",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "relative",
+      "value": "back"
+    }
+  }
+},
+
+
+
+
+
+{
+  "sentence": "Húli zài fángzi qiánmiàn.",
+  "translation": "The fox is in front of the house",
+  "language": "zh",
+  "figure": "húli",
+  "ground": "fángzi qiánmiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "qiánmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "intrinsic",
+      "value": "front"
+    }
+  }
+},
+{
+  "sentence": "Húli cóng fángzi de qiánfāng líkāi.",
+  "translation": "The fox leaves from the front of the house",
+  "language": "zh",
+  "figure": "húli",
+  "ground": "fángzi de qiánfāng",
+  "spatial_predicate": {
+    "text": "líkāi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "qiánfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "intrinsic",
+      "value": "front"
+    }
+  }
+},
+{
+  "sentence": "Húli xiàng fángzi de qiánfāng pǎo lái.",
+  "translation": "The fox runs toward the front of the house",
+  "language": "zh",
+  "figure": "húli",
+  "ground": "fángzi de qiánfāng",
+  "spatial_predicate": {
+    "text": "pǎo lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "qiánfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "intrinsic",
+      "value": "front"
+    }
+  }
+},
+
+
+{
+  "sentence": "Húli zài fángzi de hòumiàn.",
+  "translation": "The fox is behind the house",
+  "language": "zh",
+  "figure": "húli",
+  "ground": "fángzi de hòumiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "hòumiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "intrinsic",
+      "value": "back"
+    }
+  }
+},
+{
+  "sentence": "Húli cóng fángzi de hòufāng pǎo kāi.",
+  "translation": "The fox runs away from the back of the house",
+  "language": "zh",
+  "figure": "húli",
+  "ground": "fángzi de hòufāng",
+  "spatial_predicate": {
+    "text": "pǎo kāi",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "hòufāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "intrinsic",
+      "value": "back"
+    }
+  }
+},
+{
+  "sentence": "Húli xiàng fángzi de hòufāng pǎo lái.",
+  "translation": "The fox runs toward the back of the house",
+  "language": "zh",
+  "figure": "húli",
+  "ground": "fángzi de hòufāng",
+  "spatial_predicate": {
+    "text": "pǎo lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "hòufāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "intrinsic",
+      "value": "back"
+    }
+  }
+},
+
+
+{
+  "sentence": "Chē zài jiàotáng de běimiàn.",
+  "translation": "The car is to the north of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de běimiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "běimiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "north"
+    }
+  }
+},
+{
+  "sentence": "Chē cóng jiàotáng de běifāng shǐ lí.",
+  "translation": "The car drives away from the north of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de běifāng",
+  "spatial_predicate": {
+    "text": "shǐ lí",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "běifāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "north"
+    }
+  }
+},
+{
+  "sentence": "Chē xiàng jiàotáng de běifāng shǐ lái.",
+  "translation": "The car drives toward the north of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de běifāng",
+  "spatial_predicate": {
+    "text": "shǐ lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "běifāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "north"
+    }
+  }
+},
+
+
+{
+  "sentence": "Chē zài jiàotáng de nánmiàn",
+  "translation": "The car is to the south of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de nánmiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "nánmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "south"
+    }
+  }
+},
+{
+  "sentence": "Chē cóng jiàotáng de nánfāng shǐ lí.",
+  "translation": "The car drives away from the south of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de nánfāng",
+  "spatial_predicate": {
+    "text": "shǐ lí",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "nánfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "south"
+    }
+  }
+},
+{
+  "sentence": "Chē xiàng jiàotáng de nánfāng shǐ lái.",
+  "translation": "The car drives toward the south of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de nánfāng",
+  "spatial_predicate": {
+    "text": "shǐ lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "nánfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "south"
+    }
+  }
+},
+
+{
+  "sentence": "Chē zài jiàotáng de dōngmiàn.",
+  "translation": "The car is to the east of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de dōngmiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "dōngmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "east"
+    }
+  }
+},
+{
+  "sentence": "Chē cóng jiàotáng de dōngcè shǐ lí.",
+  "translation": "The car drives away from the east side of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de dōngcè",
+  "spatial_predicate": {
+    "text": "shǐ lí",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "dōngcè",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "east"
+    }
+  }
+},
+{
+  "sentence": "Chē xiàng jiàotáng de dōngfāng shǐ lái.",
+  "translation": "The car drives toward the east of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de dōngfāng",
+  "spatial_predicate": {
+    "text": "shǐ lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "dōngfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "east"
+    }
+  }
+},
+
+
+
+
+{
+  "sentence": "Chē zài jiàotáng de xīmiàn.",
+  "translation": "The car is to the west of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de xīmiàn",
+  "spatial_predicate": {
+    "text": "",
+    "type": ""
+  },
+  "spatial_markers": [
+    {
+      "text": "zài",
+      "type": "adposition"
+    },
+    {
+      "text": "xīmiàn",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "static",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "west"
+    }
+  }
+},
+{
+  "sentence": "Chē cóng jiàotáng de xīfāng shǐ lí.",
+  "translation": "The car drives away from the west of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de xīfāng",
+  "spatial_predicate": {
+    "text": "shǐ lí",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "cóng",
+      "type": "adposition"
+    },
+    {
+      "text": "xīfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "source",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "west"
+    }
+  }
+},
+{
+  "sentence": "Chē xiàng jiàotáng de xīfāng shǐ lái.",
+  "translation": "The car drives toward the west of the church",
+  "language": "zh",
+  "figure": "chē",
+  "ground": "jiàotáng de xīfāng",
+  "spatial_predicate": {
+    "text": "shǐ lái",
+    "type": "verb"
+  },
+  "spatial_markers": [
+    {
+      "text": "xiàng",
+      "type": "adposition"
+    },
+    {
+      "text": "xīfāng",
+      "type": "spatial_noun"
+    }
+  ],
+  "dynamicity": "goal",
+  "stasis": {
+    "configuration": "",
+    "projective": {
+      "type": "absolute",
+      "value": "west"
+    }
+  }
+}
+
+]

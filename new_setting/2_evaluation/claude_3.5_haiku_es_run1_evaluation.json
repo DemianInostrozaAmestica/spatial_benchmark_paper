@@ -1,0 +1,1570 @@
+{
+  "metrics": {
+    "figure": {
+      "accuracy": 0.9727891156462585,
+      "n_contributing": 63,
+      "total": 63,
+      "is_granular": true
+    },
+    "ground": {
+      "accuracy": 0.8656346324906311,
+      "n_contributing": 63,
+      "total": 63,
+      "is_granular": true
+    },
+    "spatial_predicate": {
+      "accuracy": 0.926386214936635,
+      "n_contributing": 63,
+      "total": 63,
+      "is_granular": true
+    },
+    "spatial_markers": {
+      "accuracy": 0.8271964754045302,
+      "n_contributing": 63,
+      "total": 63,
+      "is_granular": true
+    },
+    "dynamicity": {
+      "accuracy": 0.9523809523809523,
+      "correct": 60,
+      "total": 63,
+      "is_granular": false
+    },
+    "stasis_configuration": {
+      "accuracy": 0.5172335600907031,
+      "n_contributing": 42,
+      "total": 42,
+      "is_granular": true
+    },
+    "stasis_projective": {
+      "accuracy": 0.7941176470588235,
+      "n_contributing": 34,
+      "total": 34,
+      "is_granular": true
+    }
+  },
+  "detailed_results": [
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "containment"
+        ],
+        "fp": [
+          "closed"
+        ],
+        "fn": [
+          "open"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.7857142857142857,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "containment",
+          "open"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.8571428571428572,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "containment",
+          "open"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.3333333333333333,
+      "stasis_configuration_details": {
+        "tp": [
+          "containment"
+        ],
+        "fp": [
+          "+contact",
+          "closed"
+        ],
+        "fn": [
+          "-contact",
+          "open"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 0.4285714285714286,
+      "ground": 1.0,
+      "spatial_predicate": 0.6818181818181819,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "containment",
+          "open"
+        ],
+        "fp": [
+          "+contact"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 0.4285714285714286,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.3333333333333333,
+      "stasis_configuration_details": {
+        "tp": [
+          "containment"
+        ],
+        "fp": [
+          "+contact",
+          "closed"
+        ],
+        "fn": [
+          "-contact",
+          "open"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "closed",
+          "containment"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.8125,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "containment"
+        ],
+        "fp": [
+          "open"
+        ],
+        "fn": [
+          "closed"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.8571428571428572,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "containment"
+        ],
+        "fp": [
+          "open"
+        ],
+        "fn": [
+          "closed"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 0.0,
+      "stasis_configuration": 0.3333333333333333,
+      "stasis_configuration_details": {
+        "tp": [
+          "containment"
+        ],
+        "fp": [
+          "+contact",
+          "open"
+        ],
+        "fn": [
+          "-contact",
+          "closed"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.3333333333333333,
+      "stasis_configuration_details": {
+        "tp": [
+          "containment"
+        ],
+        "fp": [
+          "+contact",
+          "open"
+        ],
+        "fn": [
+          "-contact",
+          "closed"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "closed",
+          "containment"
+        ],
+        "fp": [
+          "+contact"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.5,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "attachment"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "attachment"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 0.4285714285714286,
+      "ground": 1.0,
+      "spatial_predicate": 0.7857142857142857,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "attachment"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "superposition"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.5,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact"
+        ],
+        "fp": [
+          "subposition"
+        ],
+        "fn": [
+          "superposition"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.5,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.5,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact"
+        ],
+        "fp": [
+          "subposition"
+        ],
+        "fn": [
+          "superposition"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 0.0,
+      "stasis_configuration": 0.4,
+      "stasis_configuration_details": {
+        "tp": [
+          "superposition"
+        ],
+        "fp": [
+          "+contact",
+          "top"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.4,
+      "stasis_configuration_details": {
+        "tp": [
+          "superposition"
+        ],
+        "fp": [
+          "+contact",
+          "top"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": 0.0,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [
+          "type:absolute",
+          "value:top"
+        ],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.6176470588235294,
+      "spatial_markers": 0.2777777777777778,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "+contact"
+        ],
+        "fn": [
+          "-contact",
+          "superposition"
+        ]
+      },
+      "stasis_projective": 0.0,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [
+          "type:absolute",
+          "value:north"
+        ],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.6666666666666666,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "superposition",
+          "top"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.6666666666666666,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "superposition",
+          "top"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 0.0,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [
+          "type:absolute",
+          "value:top"
+        ],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.6666666666666666,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "superposition",
+          "top"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.5,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.8571428571428571,
+      "stasis_configuration_details": {
+        "tp": [
+          "-contact",
+          "superposition",
+          "top"
+        ],
+        "fp": [
+          "+contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.5,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "superposition",
+          "top"
+        ],
+        "fp": [
+          "+contact"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.7,
+      "spatial_markers": 1.0,
+      "dynamicity": 0.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "superposition",
+          "top"
+        ],
+        "fp": [
+          "+contact"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": 0.0,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [
+          "type:absolute",
+          "value:above"
+        ],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.6666666666666666,
+      "stasis_configuration_details": {
+        "tp": [
+          "subposition"
+        ],
+        "fp": [],
+        "fn": [
+          "+contact"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 1.0,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact",
+          "subposition"
+        ],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.4,
+      "stasis_configuration_details": {
+        "tp": [
+          "+contact"
+        ],
+        "fp": [
+          "closed",
+          "containment"
+        ],
+        "fn": [
+          "subposition"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.5,
+      "stasis_configuration_details": {
+        "tp": [
+          "subposition"
+        ],
+        "fp": [
+          "+contact"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.5,
+      "stasis_configuration_details": {
+        "tp": [
+          "subposition"
+        ],
+        "fp": [
+          "+contact"
+        ],
+        "fn": [
+          "-contact"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "+contact",
+          "closed",
+          "containment"
+        ],
+        "fn": [
+          "-contact",
+          "subposition"
+        ]
+      },
+      "stasis_projective": null,
+      "stasis_projective_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.33333333333333337,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:right"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.33333333333333337,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:right"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.33333333333333337,
+      "spatial_predicate": 0.75,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:right"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.30434782608695654,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.2508650519031142,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:left"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.30434782608695654,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:left"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.30434782608695654,
+      "spatial_predicate": 0.75,
+      "spatial_markers": 0.6666666666666666,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:left"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "-contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:front"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "-contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:front"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.6428571428571428,
+      "spatial_markers": 0.5773423005565862,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:front"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:back"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.4375,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "+contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:back"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.6666666666666667,
+      "spatial_markers": 0.25,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "+contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:relative",
+          "value:back"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 0.5,
+      "stasis_projective_details": {
+        "tp": [
+          "value:front"
+        ],
+        "fp": [
+          "type:relative"
+        ],
+        "fn": [
+          "type:intrinsic"
+        ]
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.368421052631579,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.4545454545454546,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "+contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 0.5,
+      "stasis_projective_details": {
+        "tp": [
+          "value:front"
+        ],
+        "fp": [
+          "type:relative"
+        ],
+        "fn": [
+          "type:intrinsic"
+        ]
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.75,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "+contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 0.5,
+      "stasis_projective_details": {
+        "tp": [
+          "value:front"
+        ],
+        "fp": [
+          "type:relative"
+        ],
+        "fn": [
+          "type:intrinsic"
+        ]
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 0.5,
+      "stasis_projective_details": {
+        "tp": [
+          "value:back"
+        ],
+        "fp": [
+          "type:relative"
+        ],
+        "fn": [
+          "type:intrinsic"
+        ]
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.4375,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.65625,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "-contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 0.5,
+      "stasis_projective_details": {
+        "tp": [
+          "value:back"
+        ],
+        "fp": [
+          "type:relative"
+        ],
+        "fn": [
+          "type:intrinsic"
+        ]
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.6666666666666667,
+      "spatial_markers": 0.26953125,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 0.5,
+      "stasis_projective_details": {
+        "tp": [
+          "value:back"
+        ],
+        "fp": [
+          "type:relative"
+        ],
+        "fn": [
+          "type:intrinsic"
+        ]
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.4545454545454546,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.25206611570247933,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:north"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:north"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 0.7692307692307692,
+      "spatial_markers": 0.6666666666666666,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:north"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.5,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.8125,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:south"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.5,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "+contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:south"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.75,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:south"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.47619047619047616,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.8125,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:east"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.5,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:east"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.47619047619047616,
+      "spatial_predicate": 0.7692307692307692,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:east"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.4545454545454546,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.8125,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:west"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 1.0,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 1.0,
+      "dynamicity": 1.0,
+      "stasis_configuration": 0.0,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [
+          "-contact"
+        ],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:west"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    },
+    {
+      "figure": 1.0,
+      "ground": 0.4545454545454546,
+      "spatial_predicate": 1.0,
+      "spatial_markers": 0.6666666666666666,
+      "dynamicity": 1.0,
+      "stasis_configuration": null,
+      "stasis_configuration_details": {
+        "tp": [],
+        "fp": [],
+        "fn": []
+      },
+      "stasis_projective": 1.0,
+      "stasis_projective_details": {
+        "tp": [
+          "type:absolute",
+          "value:west"
+        ],
+        "fp": [],
+        "fn": []
+      }
+    }
+  ]
+}

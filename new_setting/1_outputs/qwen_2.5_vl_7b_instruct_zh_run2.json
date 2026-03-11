@@ -1,0 +1,1533 @@
+[
+  {
+    "sentence": "Māo zài hézi lǐ.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "在河子里",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi lǐ tiào.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "从河子里",
+    "spatial_predicate": {
+      "text": "tiào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      },
+      {
+        "text": "里",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[subposition] - Figure below Ground",
+      "projective": {
+        "type": "relative",
+        "value": "away"
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi lǐ tiào.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "猫箱盒子里",
+    "spatial_predicate": {
+      "text": "tiào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "里",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Yú zài yúgāng lǐ.",
+    "language": "zh",
+    "figure": "yú",
+    "ground": "yúgāng lǐ",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái bǎ yú cóng yúgāng lǐ ná le chūlái.",
+    "language": "zh",
+    "figure": "Xiǎo nán hái",
+    "ground": "yúgāng lǐ",
+    "spatial_predicate": {
+      "text": "bǎ yú cóng yúgāng lǐ ná le chūlái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      },
+      {
+        "text": "里",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái bǎ yú fàng jìn yúgāng.",
+    "language": "zh",
+    "figure": "Xiǎo nán hái",
+    "ground": "yúgāng",
+    "spatial_predicate": {
+      "text": "bǎ yú fàng jìn yúgāng",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "jìn",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo zài fángzi lǐ.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "fángzi lǐ",
+    "spatial_predicate": {
+      "text": "zài fángzi lǐ",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo cóng fángzi tiào.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "fángzi",
+    "spatial_predicate": {
+      "text": "tiào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "tiào",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "away"
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng fángzi lǐmiàn pá.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "房子里面",
+    "spatial_predicate": {
+      "text": "pá",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "li",
+        "type": "affix"
+      },
+      {
+        "text": "miàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Cāngying zài fángzi lǐ fēi.",
+    "language": "zh",
+    "figure": "Cāngying",
+    "ground": "fángzi lǐ",
+    "spatial_predicate": {
+      "text": "fēi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Cāngying cóng fángzi fēi le chūqù.",
+    "language": "zh",
+    "figure": "Cāngying",
+    "ground": "fángzi",
+    "spatial_predicate": {
+      "text": "fēi le chūqù",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Cāngying fēi jìn le fángzi lǐ.",
+    "language": "zh",
+    "figure": "Cāngying",
+    "ground": "fángzi lǐ",
+    "spatial_predicate": {
+      "text": "fēi jìn",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "里",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Cítiě xī zài bīngxiāng mén shàng.",
+    "language": "zh",
+    "figure": "Cítiě",
+    "ground": "冰箱门上",
+    "spatial_predicate": {
+      "text": "zài bīngxiāng mén shàng",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái bǎ cítiě cóng bīngxiāng shàng ná le xiàlái.",
+    "language": "zh",
+    "figure": "Xiǎo nánhái",
+    "ground": "bīngxiāng shàng",
+    "spatial_predicate": {
+      "text": "bǎ cítiě cóng bīngxiāng shàng ná le xiàlái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      },
+      {
+        "text": "上",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Xiǎo nánhái xiǎng bǎ cítiě xī zài bīngxiāng shàng.",
+    "language": "zh",
+    "figure": "Xiǎo nán hái",
+    "ground": "the top of the fridge",
+    "spatial_predicate": {
+      "text": "xiǎng bǎ cítiě xī zài bīngxiāng shàng",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Niǎo zài dì shàng.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "dì shàng",
+    "spatial_predicate": {
+      "text": "zài dì shàng",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {
+        "type": "front",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Niǎo cóng dì shàng qǐfēi.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "地面上",
+    "spatial_predicate": {
+      "text": "qǐfēi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      },
+      {
+        "text": "地",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Niǎo luò zài dì shàng.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "dì shàng",
+    "spatial_predicate": {
+      "text": "luò zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Niǎo zài fángzi shàngfāng fēi.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "fángzi shàngfāng",
+    "spatial_predicate": {
+      "text": "fēi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      },
+      {
+        "text": "上",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Niǎo cóng fángzi shàngfāng fǔchōng.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "从房子上方俯冲",
+    "spatial_predicate": {
+      "text": "fángzi shàngfāng fǔchōng",
+      "type": "spatial_predicate"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      },
+      {
+        "text": "上",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "方",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "飞",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Niǎo fēi dào le fángzi shàngmiàn.",
+    "language": "zh",
+    "figure": "Niǎo",
+    "ground": "房子的上面",
+    "spatial_predicate": {
+      "text": "fēi dào",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "上",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[subposition] - Figure (bird) below Ground (roof)",
+      "projective": {
+        "type": "",
+        "value": ""
+      }
+    }
+  },
+  {
+    "sentence": "Zhíshēngjī fēi zài dàlóu de shàngmiàn.",
+    "language": "zh",
+    "figure": "Zhíshēngjī",
+    "ground": "the top of the building",
+    "spatial_predicate": {
+      "text": "fēi zài",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      },
+      {
+        "text": "上",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Zhíshēngjī cóng dàlóu de dǐngbù fēi.",
+    "language": "zh",
+    "figure": "Zhíshēngjī",
+    "ground": "dàlóu de dǐngbù",
+    "spatial_predicate": {
+      "text": "fēi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "dǐngbù",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Zhíshēngjī zhèngzài wǎng dàlóu dǐngbù fēi.",
+    "language": "zh",
+    "figure": "Zhíshēngjī",
+    "ground": "wǎng dàlóu dǐngbù",
+    "spatial_predicate": {
+      "text": "fēi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "dǐngbù",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo zài shāndǐng shàng.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "山頂上",
+    "spatial_predicate": {
+      "text": "zài shāndǐng shàng",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "shāndǐng",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "shàng",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo cóng shāndǐng zǒu.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "山底",
+    "spatial_predicate": {
+      "text": "zǒu",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      },
+      {
+        "text": "山",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng shāndǐng pá.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "山底",
+    "spatial_predicate": {
+      "text": "xiàng shāndǐng pá",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "shāndǐng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài tǎnzi xià.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "tǎnzi xià",
+    "spatial_predicate": {
+      "text": "zài tǎnzi xià",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "xià",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[subposition] - Figure below Ground",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo cóng tǎnzi xià zuān le chūlái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "tǎnzi xià",
+    "spatial_predicate": {
+      "text": "xià zuān le",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "tǎnzi",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[subposition] [superposition]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zuān dào le tǎnzi xià.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "tǎnzi xià",
+    "spatial_predicate": {
+      "text": "zuān dào le",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "dào",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[containment][closed]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo zài zhuōzi xià.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "桌子下面",
+    "spatial_predicate": {
+      "text": "zài zhuōzi xià",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[subposition] - Figure below Ground",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo cóng zhuōzi xiàfāng pá chūlái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "桌子下方",
+    "spatial_predicate": {
+      "text": "pá chūlái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[subposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo pá dào le zhuōzi xiàmiàn.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "桌子下面",
+    "spatial_predicate": {
+      "text": "pá dào le",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàmiàn",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "below"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài hézi de yòucè.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de yòucè",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi de yòubiān pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de yòubiān",
+    "spatial_predicate": {
+      "text": "pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hézi",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo pǎo xiàng hézi de yòucè.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "the right side of the river",
+    "spatial_predicate": {
+      "text": "pǎo",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàng",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo zài hézi zuǒbiān.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "the left side of the river",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "static",
+    "stasis": {
+      "configuration": "[+contact][containment][open][superposition]",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi de zuǒcè pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de zuǒcè",
+    "spatial_predicate": {
+      "text": "pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi de zuǒcè pǎo lái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "猫箱子的左侧面跑来",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "zuǒcè",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài hézi qiánmiàn.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi qiánmiàn",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi qiánmiàn pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi qiánmiàn",
+    "spatial_predicate": {
+      "text": "pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "从",
+        "type": "adposition"
+      },
+      {
+        "text": "前",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi qiánmiàn pǎo lái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "the front of the cat",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "qiánmiàn",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo zài hézi hòumiàn.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "河子后边",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo cóng hézi de hòufāng pǎo kāi.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "hézi de hòufāng",
+    "spatial_predicate": {
+      "text": "pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "hòufāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Māo xiàng hézi de hòucè pǎo lái.",
+    "language": "zh",
+    "figure": "Māo",
+    "ground": "猫向盒子的后侧跑来",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][containment][open] - The cat's backside is in contact with the dog, but not contained within the dog.",
+      "projective": {
+        "type": "relative",
+        "value": "towards"
+      }
+    }
+  },
+  {
+    "sentence": "Húli zài fángzi qiánmiàn.",
+    "language": "zh",
+    "figure": "Húli",
+    "ground": "fángzi qiánmiàn",
+    "spatial_predicate": {
+      "text": "zài fángzi qiánmiàn",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][top]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Húli cóng fángzi de qiánfāng líkāi.",
+    "language": "zh",
+    "figure": "Húli",
+    "ground": "fángzi de qiánfāng",
+    "spatial_predicate": {
+      "text": "líkāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "líkāi",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][front]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Húli xiàng fángzi de qiánfāng pǎo lái.",
+    "language": "zh",
+    "figure": "Húli",
+    "ground": "房子的前方",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàng",
+        "type": "affix"
+      },
+      {
+        "text": "fángzi",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][front]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Húli zài fángzi de hòumiàn.",
+    "language": "zh",
+    "figure": "húli",
+    "ground": "房子的后面",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "zài",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "The Figure's spatial relation to the Ground is stable; no translational motion occurs.",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "left"
+      }
+    }
+  },
+  {
+    "sentence": "Húli cóng fángzi de hòufāng pǎo kāi.",
+    "language": "zh",
+    "figure": "Húli",
+    "ground": "fángzi de hòufāng",
+    "spatial_predicate": {
+      "text": "pǎo kāi",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][superposition][front]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Húli xiàng fángzi de hòufāng pǎo lái.",
+    "language": "zh",
+    "figure": "Húli",
+    "ground": "房子的后方",
+    "spatial_predicate": {
+      "text": "pǎo lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "front"
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de běimiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的北面",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      },
+      {
+        "text": "的",
+        "type": "affix"
+      },
+      {
+        "text": "北",
+        "type": "spatial_noun"
+      },
+      {
+        "text": "面",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "The Figure's spatial relation to the Ground is stable; no translational motion occurs.",
+    "stasis": {
+      "configuration": "[+contact][superposition]",
+      "projective": {}
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de běifāng shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "jiàotáng de běifāng",
+    "spatial_predicate": {
+      "text": "lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "běifāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[superposition][top]",
+      "projective": {
+        "type": "relative",
+        "value": "back"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de běifāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē xiàng jiàotáng",
+    "ground": "教室的北方",
+    "spatial_predicate": {
+      "text": "lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "běifāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "absolute",
+        "value": "north"
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de nánmiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的南面",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      }
+    ],
+    "dynamicity": "The Figure's spatial relation to the Ground is stable; no translational motion occurs.",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de nánfāng shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的南方",
+    "spatial_predicate": {
+      "text": "lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "nánfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de nánfāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē xiàng jiàotáng",
+    "ground": "教室的南方",
+    "spatial_predicate": {
+      "text": "xiàng jiàotáng de nánfāng shǐ lái",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "nánfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "absolute",
+        "value": "south"
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de dōngmiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的东面",
+    "spatial_predicate": {
+      "text": "zài",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      },
+      {
+        "text": "东面",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "The Figure's spatial relation to the Ground is stable; no translational motion occurs.",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de dōngcè shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的东侧",
+    "spatial_predicate": {
+      "text": "lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "dōngcè",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "",
+      "projective": {
+        "type": "relative",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de dōngfāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的东方",
+    "spatial_predicate": {
+      "text": "lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "dōngfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {
+        "type": "absolute",
+        "value": "east"
+      }
+    }
+  },
+  {
+    "sentence": "Chē zài jiàotáng de xīmiàn.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的西面",
+    "spatial_predicate": {
+      "text": "zài jiàotáng de xīmiàn",
+      "type": "copula"
+    },
+    "spatial_markers": [
+      {
+        "text": "在",
+        "type": "adposition"
+      },
+      {
+        "text": "的",
+        "type": "affix"
+      },
+      {
+        "text": "西",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "Chē cóng jiàotáng de xīfāng shǐ lí.",
+    "language": "zh",
+    "figure": "Chē",
+    "ground": "教室的西方",
+    "spatial_predicate": {
+      "text": "lí",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "de",
+        "type": "affix"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact][subposition]",
+      "projective": {
+        "type": "relative",
+        "value": "west"
+      }
+    }
+  },
+  {
+    "sentence": "Chē xiàng jiàotáng de xīfāng shǐ lái.",
+    "language": "zh",
+    "figure": "Chē xiàng jiàotáng de xīfāng shǐ lái",
+    "ground": "教室的西方",
+    "spatial_predicate": {
+      "text": "lái",
+      "type": "verb"
+    },
+    "spatial_markers": [
+      {
+        "text": "xiàng",
+        "type": "affix"
+      },
+      {
+        "text": "de",
+        "type": "affix"
+      },
+      {
+        "text": "xīfāng",
+        "type": "spatial_noun"
+      }
+    ],
+    "dynamicity": "source",
+    "stasis": {
+      "configuration": "[+contact]",
+      "projective": {}
+    }
+  }
+]

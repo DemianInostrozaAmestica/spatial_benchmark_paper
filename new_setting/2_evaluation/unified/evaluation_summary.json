@@ -1,0 +1,176 @@
+{
+  "claude_3.5_sonnet_zh_unified_zh": {
+    "dynamicity": {
+      "mean": 0.9841269841269841,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": false,
+      "total": 63,
+      "n_contributing": 0
+    },
+    "stasis_configuration": {
+      "mean": 0.5131313131313132,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 33,
+      "n_contributing": 33
+    },
+    "ground": {
+      "mean": 0.8530313879937941,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "spatial_predicate": {
+      "mean": 0.8668745275888131,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "stasis_projective": {
+      "mean": 0.6666666666666666,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 33,
+      "n_contributing": 33
+    },
+    "figure": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "spatial_markers": {
+      "mean": 0.5256835672744764,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    }
+  },
+  "gpt_4o_zh_unified_zh": {
+    "dynamicity": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": false,
+      "total": 63,
+      "n_contributing": 0
+    },
+    "stasis_configuration": {
+      "mean": 0.28288288288288294,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 37,
+      "n_contributing": 37
+    },
+    "ground": {
+      "mean": 0.8985525984272853,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "spatial_predicate": {
+      "mean": 0.6956538170823885,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "stasis_projective": {
+      "mean": 0.5,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 35,
+      "n_contributing": 35
+    },
+    "figure": {
+      "mean": 0.9940476190476191,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "spatial_markers": {
+      "mean": 0.41522770219198785,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    }
+  },
+  "qwen2.5_vl_72b_instruct_zh_unified_zh": {
+    "dynamicity": {
+      "mean": 0.9047619047619048,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": false,
+      "total": 63,
+      "n_contributing": 0
+    },
+    "stasis_configuration": {
+      "mean": 0.36260162601626017,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 41,
+      "n_contributing": 41
+    },
+    "ground": {
+      "mean": 0.9291974339593387,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "spatial_predicate": {
+      "mean": 0.6535197412298249,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "stasis_projective": {
+      "mean": 0.4032258064516129,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 31,
+      "n_contributing": 31
+    },
+    "figure": {
+      "mean": 0.9940476190476191,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    },
+    "spatial_markers": {
+      "mean": 0.44378331623654754,
+      "std": 0.0,
+      "n_runs": 1,
+      "is_granular": true,
+      "total": 63,
+      "n_contributing": 63
+    }
+  }
+}

@@ -1,0 +1,25 @@
+\begin{table*}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Configuration Breakdown Difference: Multimodal vs Text-only (small) (percentage points)}
+\label{tab:multimodal_vs_text_configuration_breakdown_small}
+\begin{tabular}{lccccccccc}
+\hline\hline
+ & \multicolumn{3}{c}{Claude-3.5-Haiku} & \multicolumn{3}{c}{GPT-4o-mini} & \multicolumn{3}{c}{Qwen2.5-7B} \\
+ & ES & EU & ZH & ES & EU & ZH & ES & EU & ZH \\
+\hline
+{[}+contact{]}{[}containment{]}{[}open{]} & +0.0 & -12.2 & +11.1 & +5.6 & -66.7 & +11.1 & +41.1 & -8.6 & +37.8 \\
+{[}-contact{]}{[}containment{]}{[}open{]} & +0.0 & +0.0 & +16.7 & +0.0 & -61.1 & +11.1 & +13.3 & +37.8 & +44.4 \\
+{[}+contact{]}{[}containment{]}{[}closed{]} & -11.1 & -22.2 & -2.2 & +11.1 & -38.9 & +0.0 & -5.6 & +26.7 & +6.1 \\
+{[}-contact{]}{[}containment{]}{[}closed{]} & -5.6 & +0.0 & -10.2 & +5.6 & -33.3 & +0.0 & -11.1 & +14.1 & +22.2 \\
+{[}+contact{]}{[}attachment{]} & +0.0 & -13.3 & +0.0 & -8.3 & -40.0 & +1.9 & +0.6 & +36.1 & +26.7 \\
+{[}+contact{]}{[}superposition{]} & -33.3 & -40.0 & -61.1 & +13.3 & +0.0 & -8.3 & +19.4 & +5.0 & +23.9 \\
+{[}-contact{]}{[}superposition{]} & +26.7 & +3.3 & +33.3 & -10.0 & +15.6 & -2.2 & -3.3 & +0.0 & -16.7 \\
+{[}+contact{]}{[}superposition{]}{[}top{]} & -100.0 & -59.2 & +16.7 & -11.1 & -55.6 & +42.2 & -16.7 & -25.6 & -30.0 \\
+{[}-contact{]}{[}superposition{]}{[}top{]} & -53.2 & -31.1 & +31.1 & -26.7 & +0.0 & +0.0 & -20.0 & -32.2 & -43.3 \\
+{[}+contact{]}{[}subposition{]} & -24.4 & -15.0 & -60.0 & -17.8 & -40.0 & +0.0 & +18.9 & +22.2 & +38.3 \\
+{[}-contact{]}{[}subposition{]} & +5.0 & -16.7 & +11.1 & -30.0 & +13.9 & +0.0 & -2.8 & -11.1 & -30.6 \\
+\hline\hline
+\end{tabular}
+\end{table*}

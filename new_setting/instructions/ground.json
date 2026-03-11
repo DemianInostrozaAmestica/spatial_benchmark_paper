@@ -1,0 +1,13 @@
+[
+  {
+    "ground": "The reference object, site, or region relative to which the Figure's location or motion is specified. Extract the complete noun phrase that serves as the landmark, including all determiners, modifiers, and complements. This includes any lexical elements with spatial meaning (like 'top', 'front', 'right', 'side', 'cima', 'lado', '上面') when they function as the head noun of the phrase. The entire noun phrase built around such spatial nouns (e.g., 'la cima del edificio', 'the top of the mountain', '大楼的上面') must be extracted as the complete ground."
+  },
+  {
+    "output_template": {
+      "description": "Output a single JSON object with only the ground field. Output only the JSON object with proper formatting. Do not output anything before or after the object. No extra keys, no comments.",
+      "template": {
+        "ground": ""
+      }
+    }
+  }
+]

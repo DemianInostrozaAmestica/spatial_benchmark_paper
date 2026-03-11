@@ -1,0 +1,83 @@
+Katua kutxan dago.
+Katua kutxatik jauzi egiten ari da.
+Katua kutxara jauzi egiten ari da.
+
+Arraina arrainontzian dago.
+Umea arraina arrainontzitik ateratzen ari da.
+Umea arraina arrainontzian sartzen ari da.
+
+Katua etxe barruan dago.
+Katua etxetik ateratzen ari da.
+Katua etxean sartzen ari da.
+
+Eulia etxe barruan dago.
+Eulia etxetik ateratzen ari da.
+Eulia etxean sartzen ari da.
+
+Imana hozkailuari itsatsita dago.
+Umea imana hozkailutik kentzen ari da.
+Umea imana hozkailuari itsasten ari zaio.
+
+Txoria lurraren gainean dago.
+Txoria lurretik altxatzen ari da.
+Txoria lurrera jaisten ari da.
+
+Txoria etxearen gainean hegan egiten ari da.
+Txoria etxe gainetik kanpora hegan egiten ari da.
+Txoria etxe gainera hegan egiten ari da.
+
+Katua mendiaren tontorrean dago.
+Katua mendiaren tontorretik jaisten ari da.
+Katua mendiaren tontorrera igotzen ari da.
+
+Helikopteroa eraikinaren gainean dago.
+Helikopteroa eraikinetik behera doa.
+Helikopteroa eraikinera igotzen ari da.
+
+Katua mantaren azpian dago.
+Katua mantaren azpitik ateratzen ari da.
+Katua mantaren azpira doa.
+
+Katua mahaiaren azpian dago.
+Katua mahaiaren azpitik ateratzen ari da.
+Katua mahaiaren azpira doa.
+
+Katua kutxaren eskuinean dago.
+Katua kutxaren eskuinera mugitzen ari da.
+Katua kutxaren eskuinetik mugitzen ari da.
+
+Katua kutxaren ezkerretara dago.
+Katua kutxaren ezkerretik mugitzen ari da.
+Katua kutxaren ezkerretara mugitzen ari da.
+
+Katua kutxaren aurrean dago.
+Katua kutxaren aurretik mugitzen ari da.
+Katua kutxaren aurrera mugitzen ari da.
+
+Katua kutxaren atzean dago.
+Katua kutxaren atzetik mugitzen ari da.
+Katua kutxaren atzera mugitzen ari da.
+
+Azeria etxearen aurrean dago.
+Azeria etxearen aurretik aldentzen ari da.
+Azeria etxearen aurrera hurbiltzen ari da.
+
+Azeria etxearen atzean dago.
+Azeria etxearen atzetik mugitzen ari da.
+Azeria etxearen atzera hurbiltzen ari da.
+
+Autoa elizaren iparraldera dago.
+Autoa elizaren iparraldetik mugitzen ari da.
+Autoa elizaren iparralderantz mugitzen ari da.
+
+Autoa elizaren hegoaldera dago.
+Autoa elizaren hegoaldetik aldentzen ari da.
+Autoa elizaren hegoaldera hurbiltzen ari da.
+
+Autoa elizaren ekialdera dago.
+Autoa elizaren ekialdetik aldentzen ari da.
+Autoa elizaren ekialdera hurbiltzen ari da.
+
+Autoa elizaren mendebaldean dago.
+Autoa elizaren mendebaldetik aldentzen ari da.
+Autoa elizaren mendebaldera hurbiltzen ari da.

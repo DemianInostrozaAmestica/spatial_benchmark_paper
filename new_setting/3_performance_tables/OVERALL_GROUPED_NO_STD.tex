@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Overall small (\%). Figure/Ground: Levenshtein similarity; Predicate/Markers: avg. Levenshtein/type match; Dynamicity: accuracy; Configuration/Projective: F1-score.}
+\label{tab:overall_small}
+\begin{tabular}{lccccccccc}
+\hline\hline
+ & \multicolumn{3}{c}{\textbf{Spanish}} & \multicolumn{3}{c}{\textbf{Basque}} & \multicolumn{3}{c}{\textbf{Chinese}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+ & Haiku & GPT-mini & Qwen-7B & Haiku & GPT-mini & Qwen-7B & Haiku & GPT-mini & Qwen-7B \\
+\hline
+Figure & 97.3 & 96.4 & 94.8 & 86.0 & 40.8 & 85.2 & 88.2 & 65.8 & 91.0 \\
+Ground & 86.5 & 89.5 & 88.3 & 93.0 & 78.8 & 67.2 & 99.2 & 96.4 & 43.6 \\
+Predicate & 92.7 & 74.7 & 75.8 & 84.1 & 89.2 & 88.3 & 69.8 & 66.9 & 59.2 \\
+Markers & 83.5 & 49.1 & 63.4 & 29.6 & 15.3 & 18.5 & 73.7 & 67.1 & 29.3 \\
+Dynamicity & 95.2 & 89.4 & 75.7 & 94.7 & 77.8 & 58.2 & 93.7 & 76.7 & 43.9 \\
+Configuration & 50.3 & 30.4 & 30.6 & 42.6 & 26.4 & 21.9 & 31.8 & 24.9 & 22.6 \\
+Projective & 78.7 & 39.9 & 32.8 & 83.0 & 31.9 & 26.0 & 72.3 & 41.0 & 28.8 \\
+\hline\hline
+\end{tabular}
+\end{table*}

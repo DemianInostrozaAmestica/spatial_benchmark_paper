@@ -1,0 +1,55 @@
+\section{Annotation Guidelines}
+\label{app:guidelines}
+
+\subsection*{Figure}
+The noun phrase denoting the entity whose location or motion is being described. Extract the complete NP in its base form: include all determiners, modifiers, and complements that belong to the phrase itself, but exclude independent adpositions. For contractions (e.g., `al' = `a' + `el'), extract only the NP component (`el').
+
+\subsection*{Ground}
+The reference object, site, or region relative to which the Figure's location or motion is specified. Extract the complete noun phrase that serves as the landmark, including all determiners, modifiers, and complements. This includes any lexical elements with spatial meaning (like `top', `front', `right', `side', `cima', `lado', `上面') when they function as the head noun of the phrase. The entire noun phrase built around such spatial nouns (e.g., `la cima del edificio', `the top of the mountain', `大楼的上面') must be extracted as the complete ground.
+
+\subsection*{Spatial Predicate}
+The predicate that expresses the static relation or motion event linking Figure and Ground. Extract the complete predicate as it appears in the sentence, including all its grammatical elements and any complements that are part of the verbal unit itself. Do NOT include spatial markers that are connected to the Ground. Includes both `text' (the surface form) and `type' (grammatical category). If the construction does not have a spatial predicate, the entire field should be an empty string ``''.
+
+\begin{itemize}
+\item verb: Lexical verbs that denote actions, states, or processes (e.g., lies, sits, runs, goes, remains).
+\item copula: Grammatical elements that link the figure to the ground, typically expressing attribution rather than action (e.g., is, was).
+\end{itemize}
+
+\subsection*{Spatial Markers}
+A list of elements that encode the spatial relationship between a figure (the entity whose location or motion is being described) and a ground (the reference object). Only include elements that are grammatically linked to a ground NP. Each marker is recorded separately with `text' and `type'. Markers must be listed in their order of appearance in the sentence. If the construction has no spatial markers, the entire field should be an empty list [].
+
+\begin{itemize}
+\item adposition: Prepositions, postpositions, or fixed multi-word constructions that have grammaticalized as inseparable units (e.g., `on', `in', `at', `on top of', `encima de', `在'). When contractions or fused forms incorporate elements that belong to the ground NP (e.g., Spanish `del' = `de' + `el'), report only the spatial marker portion (e.g., `de'), while the ground NP element remains part of the ground. For multi-word adpositions, determine if the expression is grammaticalized as a fixed unit: if it does not accept internal modification (e.g., `on top of', `encima de'), mark it as a single adposition; if the spatial noun retains nominal behavior and accepts modification (e.g., `on the top of', `en la cima de'), separate the adposition from the spatial noun.
+\item affix: Case markers or other morphological affixes that encode spatial meaning (e.g., Latin ablative `-o', accusative `-um', Basque inessive `-n').
+\item spatial\_noun: Lexical nouns with spatial meaning that function as the head of the ground NP. Extract only the stem or head noun itself (e.g., `top', `cima', `上面', `gain'), excluding determiners, modifiers, and inflectional morphology. Examples: `cima' (from `la cima del edificio'), `gain' (from `mahaiaren gainean').
+\end{itemize}
+
+\subsection*{Dynamicity}
+The temporal aspect of the spatial relation, indicating whether the relation is static or involves motion.
+
+\begin{itemize}
+\item static: The Figure's spatial relation to the Ground is stable; no translational motion occurs.
+\item source: The Figure moves away from the Ground, which serves as the point of departure of the motion.
+\item goal: The Figure moves toward the Ground, which serves as the final location of the motion.
+\end{itemize}
+
+\subsection*{Stasis}
+The spatial relationship between Figure and Ground. ALWAYS include both `configuration' and `projective' keys.
+
+dynamic\_rule: For motion: if Figure moves AWAY FROM Ground, describe INITIAL state; if TOWARD Ground, describe FINAL state.
+
+configuration: Topological relationship as concatenated primitives in brackets (e.g., `[+contact][containment][open]'). Contact ([+contact] or [-contact]) must ALWAYS be first. Use empty string if projective is used.
+
+\begin{itemize}
+\item contact: [+contact] or [-contact] - physical contact between Figure and Ground. ALWAYS first.
+\item containment: [containment][open] (partial enclosure) or [containment][closed] (full enclosure)
+\item attachment: [attachment] - mechanically fastened
+\item superposition: [superposition] - Figure above Ground. Add [top] if on uppermost surface.
+\item subposition: [subposition] - Figure below Ground
+\end{itemize}
+
+projective: Angular relationships via frames of reference. If configuration is used, include this key with empty strings.
+
+type: `absolute' (fixed bearings), `relative' (viewer-dependent), or `intrinsic' (object's inherent parts)
+
+value: north | south | east | west | left | right | front | back

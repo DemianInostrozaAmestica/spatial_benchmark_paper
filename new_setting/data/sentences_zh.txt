@@ -1,0 +1,86 @@
+Māo zài hézi lǐ.
+Māo cóng hézi lǐ tiào.
+Māo xiàng hézi lǐ tiào.
+
+Yú zài yúgāng lǐ.
+Xiǎo nánhái bǎ yú cóng yúgāng lǐ ná le chūlái.
+Xiǎo nánhái bǎ yú fàng jìn yúgāng.
+
+Māo zài fángzi lǐ.
+Māo cóng fángzi tiào.
+Māo xiàng fángzi lǐmiàn pá.
+
+Cāngying zài fángzi lǐ fēi.
+Cāngying cóng fángzi fēi le chūqù.
+Cāngying fēi jìn le fángzi lǐ.
+
+Cítiě xī zài bīngxiāng mén shàng.
+Xiǎo nánhái bǎ cítiě cóng bīngxiāng shàng ná le xiàlái.
+Xiǎo nánhái xiǎng bǎ cítiě xī zài bīngxiāng shàng.
+
+Niǎo zài dì shàng.
+Niǎo cóng dì shàng qǐfēi.
+Niǎo luò zài dì shàng.
+
+Niǎo zài fángzi shàngfāng fēi.
+Niǎo cóng fángzi shàngfāng fǔchōng.
+Niǎo fēi dào le fángzi shàngmiàn.
+
+Zhíshēngjī fēi zài dàlóu de shàngmiàn.
+Zhíshēngjī cóng dàlóu de dǐngbù fēi.
+Zhíshēngjī zhèngzài wǎng dàlóu dǐngbù fēi.
+
+Māo zài shāndǐng shàng.
+Māo cóng shāndǐng zǒu.
+Māo xiàng shāndǐng pá.
+
+Māo zài tǎnzi xià.
+Māo cóng tǎnzi xià zuān le chūlái.
+Māo zuān dào le tǎnzi xià.
+
+Māo zài zhuōzi xià.
+Māo cóng zhuōzi xiàfāng pá chūlái.
+Māo pá dào le zhuōzi xiàmiàn.
+
+
+Māo zài hézi de yòucè.
+Māo cóng hézi de yòubiān pǎo kāi.
+Māo pǎo xiàng hézi de yòucè.
+
+Māo zài hézi zuǒbiān.
+Māo cóng hézi de zuǒcè pǎo kāi.
+Māo xiàng hézi de zuǒcè pǎo lái.
+
+Māo zài hézi qiánmiàn.
+Māo cóng hézi qiánmiàn pǎo kāi.
+Māo xiàng hézi qiánmiàn pǎo lái.
+
+Māo zài hézi hòumiàn.
+Māo cóng hézi de hòufāng pǎo kāi.
+Māo xiàng hézi de hòucè pǎo lái.
+
+
+Húli zài fángzi qiánmiàn.
+Húli cóng fángzi de qiánfāng líkāi.
+Húli xiàng fángzi de qiánfāng pǎo lái.
+
+Húli zài fángzi de hòumiàn.
+Húli cóng fángzi de hòufāng pǎo kāi.
+Húli xiàng fángzi de hòufāng pǎo lái.
+
+
+Chē zài jiàotáng de běimiàn.
+Chē cóng jiàotáng de běifāng shǐ lí.
+Chē xiàng jiàotáng de běifāng shǐ lái.
+
+Chē zài jiàotáng de nánmiàn.
+Chē cóng jiàotáng de nánfāng shǐ lí.
+Chē xiàng jiàotáng de nánfāng shǐ lái.
+
+Chē zài jiàotáng de dōngmiàn.
+Chē cóng jiàotáng de dōngcè shǐ lí.
+Chē xiàng jiàotáng de dōngfāng shǐ lái.
+
+Chē zài jiàotáng de xīmiàn.
+Chē cóng jiàotáng de xīfāng shǐ lí.
+Chē xiàng jiàotáng de xīfāng shǐ lái.

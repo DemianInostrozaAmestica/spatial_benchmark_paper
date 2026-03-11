@@ -1,0 +1,84 @@
+El gato está en la caja.
+El gato sale de la caja.
+El gato entra a la caja.
+
+El pez está en la pecera.
+El niño sacó al pez de la pecera.
+El niño puso al pez en la pecera.
+
+El gato está en la casa.
+El gato salió de la casa.
+El gato entró a la casa.
+
+La mosca está volando dentro de la casa.
+La mosca salió de la casa. 
+La mosca entró en la casa. 
+
+El imán está pegado en el refrigerador.
+El niño despegó el imán del refrigerador.
+El niño pegó el imán en el refrigerador.
+
+El pájaro está en el suelo.
+El pájaro se levantó del suelo.
+El pájaro bajó al suelo.
+
+El pájaro está volando sobre la casa.
+El pájaro voló desde arriba de la casa.
+El pájaro voló hacia arriba de la casa.
+
+El gato está en la cima de la montaña.
+El gato bajó desde la cima de la montaña.
+El gato subió a la cima de la montaña.
+
+El helicóptero está flotando sobre el techo del edificio.
+El helicóptero voló desde el techo del edificio.
+El helicóptero voló sobre el techo del edificio.
+
+El gato está debajo de la manta.
+El gato salió de debajo de la manta.
+El gato se metió debajo de la manta.
+
+El gato está debajo de la mesa.
+El gato salió de debajo de la mesa.
+El gato se metió debajo de la mesa.
+
+El gato está a la derecha de la casa.
+El gato corrió desde la derecha de la casa.
+El gato corrió hacia la derecha de la casa.
+
+El gato está a la izquierda de la casa.
+El gato corrió desde la izquierda de la casa.
+El gato corrió hacia la izquierda de la casa.
+
+El gato está adelante de la caja.
+El gato corrió desde adelante de la caja.
+El gato corrió hacia adelante de la caja.
+
+El gato está atrás de la caja.
+El gato corrió desde atrás de la caja.
+El gato corrió hacia atrás de la caja.
+
+El zorro está delante de la casa.
+El zorro se aleja de adelante de la casa.
+El zorro camina hacia el frente de la casa. 
+
+El zorro está atrás de la casa. 
+El zorro se aleja de atrás de la casa. 
+El zorro camina hacia atrás de la casa. 
+
+El automóvil está al norte de la iglesia.
+El automóvil se alejó desde el norte de la iglesia.
+El automóvil condujo hacia el norte de la iglesia.
+
+El automóvil está al sur de la iglesia.
+El automóvil se alejó desde el sur de la iglesia.
+El automóvil condujo hacia el sur de la iglesia.
+
+El automóvil está al este de la iglesia.
+El automóvil se alejó desde el este de la iglesia.
+El automóvil condujo hacia el este de la iglesia.
+
+El automóvil está al oeste de la iglesia.
+El automóvil se alejó desde el oeste de la iglesia.
+El automóvil condujo hacia el oeste de la iglesia.
+

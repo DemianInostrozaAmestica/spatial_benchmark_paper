@@ -1,0 +1,13 @@
+[
+  {
+    "figure": "The noun phrase denoting the entity whose location or motion is being described. Extract the complete NP in its base form: include all determiners, modifiers, and complements that belong to the phrase itself, but exclude independent adpositions. For contractions (e.g., 'al' = 'a' + 'el'), extract only the NP component ('el')."
+  },
+  {
+    "output_template": {
+      "description": "Output a single JSON object with only the figure field. Output only the JSON object with proper formatting. Do not output anything before or after the object. No extra keys, no comments.",
+      "template": {
+        "figure": ""
+      }
+    }
+  }
+]

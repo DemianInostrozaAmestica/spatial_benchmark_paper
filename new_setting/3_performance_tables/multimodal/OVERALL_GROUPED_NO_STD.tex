@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{Evaluation Performance by Component (multimodal) (\%). Figure/Ground: Levenshtein similarity; Predicate/Markers: avg. Levenshtein/type match; Dynamicity: accuracy; Configuration/Projective: F1-score.}
+\label{tab:multimodal_overall}
+\begin{tabular}{lcccccccccccccccccc}
+\hline\hline
+ & \multicolumn{3}{c}{\textbf{Claude}} & \multicolumn{3}{c}{\textbf{Haiku}} & \multicolumn{3}{c}{\textbf{GPT-4o}} & \multicolumn{3}{c}{\textbf{GPT-mini}} & \multicolumn{3}{c}{\textbf{Qwen}} & \multicolumn{3}{c}{\textbf{Qwen-7B}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10} \cmidrule(lr){11-13} \cmidrule(lr){14-16} \cmidrule(lr){17-19}
+ & ES & EU & ZH & ES & EU & ZH & ES & EU & ZH & ES & EU & ZH & ES & EU & ZH & ES & EU & ZH \\
+\hline
+Figure & 97.3 & 100.0 & 100.0 & 96.4 & 86.5 & 93.9 & 100.0 & 96.1 & 100.0 & 88.6 & 41.2 & 60.1 & 99.5 & 89.2 & 100.0 & 78.2 & 69.8 & 74.0 \\
+Ground & 79.0 & 77.3 & 91.4 & 86.0 & 60.5 & 97.7 & 85.4 & 98.7 & 100.0 & 84.3 & 95.7 & 95.0 & 83.6 & 92.4 & 91.6 & 80.1 & 51.5 & 66.9 \\
+Predicate & 99.2 & 91.0 & 67.7 & 86.2 & 88.7 & 69.3 & 98.4 & 96.6 & 64.2 & 48.0 & 89.2 & 59.9 & 88.2 & 85.7 & 62.2 & 59.9 & 35.2 & 37.5 \\
+Markers & 73.0 & 50.7 & 83.2 & 74.3 & 17.8 & 66.0 & 78.9 & 42.0 & 67.8 & 39.8 & 15.0 & 50.3 & 71.6 & 15.6 & 55.0 & 54.7 & 16.3 & 28.0 \\
+Dynamicity & 85.7 & 100.0 & 95.2 & 93.7 & 95.2 & 88.9 & 93.7 & 96.8 & 96.8 & 52.4 & 85.7 & 82.5 & 90.5 & 79.4 & 92.1 & 69.8 & 60.3 & 55.6 \\
+Configuration & 62.9 & 70.1 & 58.9 & 33.1 & 29.9 & 33.7 & 63.9 & 58.1 & 50.4 & 27.8 & 11.8 & 28.0 & 47.1 & 45.6 & 47.8 & 33.0 & 26.0 & 25.5 \\
+Projective & 78.6 & 81.8 & 70.8 & 65.0 & 70.0 & 47.7 & 90.0 & 61.8 & 54.4 & 39.6 & 55.0 & 43.3 & 63.3 & 50.0 & 66.7 & 38.4 & 33.9 & 39.1 \\
+\hline\hline
+\end{tabular}
+\end{table*}

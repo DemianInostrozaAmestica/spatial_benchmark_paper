@@ -1,0 +1,91 @@
+[
+  {
+    "figure": "The noun phrase denoting the entity whose location or motion is being described. Extract the complete NP in its base form: include all determiners, modifiers, and complements that belong to the phrase itself, but exclude independent adpositions. For contractions (e.g., 'al' = 'a' + 'el'), extract only the NP component ('el')."
+  },
+  {
+    "ground": "The reference object, site, or region relative to which the Figure's location or motion is specified. Extract the complete noun phrase that serves as the landmark, including all determiners, modifiers, and complements. This includes any lexical elements with spatial meaning (like 'top', 'front', 'right', 'side', 'cima', 'lado', '上面') when they function as the head noun of the phrase. The entire noun phrase built around such spatial nouns (e.g., 'la cima del edificio', 'the top of the mountain', '大楼的上面') must be extracted as the complete ground."
+  },
+  {
+    "spatial_predicate": "The predicate that expresses the static relation or motion event linking Figure and Ground. Extract the complete predicate as it appears in the sentence, including all its grammatical elements and any complements that are part of the verbal unit itself. Do NOT include spatial markers that are connected to the Ground. Includes both 'text' (the surface form) and 'type' (grammatical category). If the construction does not have a spatial predicate, the entire field should be an empty string \"\"."
+  },
+  {
+    "spatial_predicate_type": {
+      "verb": "Lexical verbs that denote actions, states, or processes (e.g., lies, sits, runs, goes, remains).",
+      "copula": "Grammatical elements that link the figure to the ground, typically expressing attribution rather than action (e.g., is, was)."
+    }
+  },
+  {
+    "spatial_markers": "A list of elements that encode the spatial relationship between a figure (the entity whose location or motion is being described) and a ground (the reference object). Only include elements that are grammatically linked to a ground NP. Each marker is recorded separately with 'text' and 'type'. Markers must be listed in their order of appearance in the sentence. If the construction has no spatial markers, the entire field should be an empty list []."
+  },
+  {
+    "spatial_marker_types": {
+      "adposition": "Prepositions, postpositions, or fixed multi-word constructions that have grammaticalized as inseparable units (e.g., 'on', 'in', 'at', 'on top of', 'encima de', '在'). When contractions or fused forms incorporate elements that belong to the ground NP (e.g., Spanish 'del' = 'de' + 'el'), report only the spatial marker portion (e.g., 'de'), while the ground NP element remains part of the ground. For multi-word adpositions, determine if the expression is grammaticalized as a fixed unit: if it does not accept internal modification (e.g., 'on top of', 'encima de'), mark it as a single adposition; if the spatial noun retains nominal behavior and accepts modification (e.g., 'on the top of', 'en la cima de'), separate the adposition from the spatial noun.",
+      "affix": "Case markers or other morphological affixes that encode spatial meaning (e.g., Latin ablative '-o', accusative '-um', Basque inessive '-n').",
+      "spatial_noun": "Lexical nouns with spatial meaning that function as the head of the ground NP. Extract only the stem or head noun itself (e.g., 'top', 'cima', '上面', 'gain'), excluding determiners, modifiers, and inflectional morphology. Examples: 'cima' (from 'la cima del edificio'), 'gain' (from 'mahaiaren gainean')."
+    }
+  },
+  {
+    "dynamicity": "The temporal aspect of the spatial relation, indicating whether the relation is static or involves motion. If the value is 'source', the configuration describes the initial state at the beginning of the motion. If the value is 'goal', the configuration describes the final state at the end of the motion.",
+    "dynamicity_values": {
+      "static": "The Figure's spatial relation to the Ground is stable; no translational motion occurs.",
+      "source": "The Figure moves away from the Ground, which serves as the point of departure of the motion.",
+      "goal": "The Figure moves toward the Ground, which serves as the final location of the motion."
+    }
+  },
+  {
+    "stasis": "The overall type of spatial relationship between Figure and Ground. This field contains two mutually exclusive sub-fields: 'configuration' for topological (non-angular) relations, and 'projective' for angular relations based on frames of reference. Only one of these sub-fields can have a value; if one is filled, the other must be empty.",
+    "dynamic_rule": "For motion: if Figure moves AWAY FROM Ground, describe INITIAL state; if TOWARD Ground, describe FINAL state."
+  },
+  {
+    "configuration": "The topological relationship between figure and ground, described as a set of primitive components. The output must be a single string formed by concatenating all applicable primitive components with each primitive enclosed in square brackets. Do not use commas, quotes, or spaces between the bracketed primitives. For example: '[+contact][superposition][top]' or '[-contact][containment][open]'. The contact primitive ([+contact] or [-contact]) must ALWAYS be declared first in every configuration. If projective is used instead, this field must be an empty string \"\".",
+    "configuration_values": {
+      "contact": "Specifies whether the Figure and Ground are in physical contact. This primitive is expressed as '[+contact]' or '[-contact]' and must ALWAYS be the first component in the configuration string.",
+      "containment": "A configuration where the Figure is located within the boundaries of the Ground. Use '[containment][open]' if the Ground does not fully enclose the Figure (e.g., 'in the cup'). Use '[containment][closed]' if the Ground fully encloses the Figure (e.g., 'in the room').",
+      "attachment": "A configuration where the Figure is mechanically fastened to the Ground. Expressed as '[attachment]'.",
+      "superposition": "A vertical configuration where the Figure is located superior to the Ground. Expressed as '[superposition]'. Add '[top]' (e.g., '[superposition][top]') if the figure is in contact with the Ground's uppermost vertical surface.",
+      "subposition": "A vertical configuration where the Figure is located inferior to the Ground. Expressed as '[subposition]'. Add '[bottom]' (e.g., '[subposition][bottom]') if the figure is in the Ground's lowermost vertical region."
+    }
+  },
+  {
+    "projective": "Angular spatial relationships expressed through frames of reference, used when Figure and Ground are separated in space and direction/angle specification is required. Contains 'type' (the frame of reference system) and 'value' (the specific directional label). If configuration is used instead, both type and value must be empty strings \"\".",
+    "projective_structure": {
+      "type": "The frame of reference system used. Must be either 'absolute', 'relative', or 'intrinsic'. Empty string \"\" if configuration is used.",
+      "value": "The specific directional label within the chosen frame of reference. Empty string \"\" if configuration is used or if type is empty."
+    },
+    "projective_types": {
+      "absolute": "A coordinate system based on fixed bearings (cardinal directions) that are independent of the viewer's position (e.g., north, south).",
+      "relative": "A coordinate system where angular distinctions are derived from the observer's own bodily axes (front, back, left, right) and mapped onto the ground object.",
+      "intrinsic": "A coordinate system that relies on the prior assignment of inherent parts or facets to the ground object itself (e.g., its 'front', 'back') independent of the viewer."
+    },
+    "projective_values": "north | south | east | west | left | right | front | back"
+  },
+  {
+    "output_template": {
+      "description": "Output a single JSON object for the analyzed sentence. The object must follow this exact key order: sentence, language, figure, ground, spatial_predicate, spatial_markers, dynamicity, stasis. The sentence field must match exactly the sentence provided to you. Output only the JSON object with proper formatting. Do not output anything before or after the object. No extra keys, no comments. For the field 'language', use the ISO 639-1 code of the language (e.g., 'es' for Spanish).",
+      "template": {
+        "sentence": "",
+        "language": "",
+        "figure": "",
+        "ground": "",
+        "spatial_predicate": {
+          "text": "",
+          "type": ""
+        },
+        "spatial_markers": [
+          {
+            "text": "",
+            "type": ""
+          }
+        ],
+        "dynamicity": "",
+        "stasis": {
+          "configuration": "",
+          "projective": {
+            "type": "",
+            "value": ""
+          }
+        }
+      }
+    }
+  }
+]

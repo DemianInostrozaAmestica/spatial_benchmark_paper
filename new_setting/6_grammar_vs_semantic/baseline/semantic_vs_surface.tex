@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\resizebox{\linewidth}{!}{
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+\multirow{2}{*}{\textbf{Model}} & \multicolumn{2}{c}{\textbf{Spanish}} & \multicolumn{2}{c}{\textbf{Basque}} & \multicolumn{2}{c}{\textbf{Chinese}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+ & \textit{Surface} & \textit{Sem} & \textit{Surface} & \textit{Sem} & \textit{Surface} & \textit{Sem} \\ \midrule
+\textbf{Claude-3.5-Sonnet} & 89.6 & 86.6 & 89.6 & 80.7 & 89.5 & 75.6 \\
+\textbf{Gpt-4O} & 89.7 & 85.5 & 83.4 & 82.7 & 82.3 & 67.5 \\
+\textbf{Qwen2.5-Vl-72B-Instruct} & 87.8 & 67.3 & 66.5 & 57.6 & 81.6 & 68.0 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Surface vs Semantic accuracy baseline (\%).}
+\label{tab:sem_gram_baseline}
+\end{table}
